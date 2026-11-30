@@ -97,25 +97,17 @@ def text_c(d, xc, y, s, size, fill=WHITE, stroke=10, maxw=W - 100):
     while w > maxw: size -= 4; f = font(size); w = d.textlength(s, font=f)
     d.text((xc - w / 2, y), s, font=f, fill=fill, stroke_width=stroke, stroke_fill=BLACK)
 
+sys.path.insert(0, HERE)
+import mascots as _M
+MASCOT = spec.get("mascot", "explorador")
 def mascot(img, cx, cy, s, t, look=0):
-    """Personaje propio del canal: burbuja amarilla con ojos."""
-    d = ImageDraw.Draw(img)
-    by = cy + 10 * math.sin(t * 5)
-    d.ellipse([cx - s, by - s, cx + s, by + s], fill=YEL, outline=BLACK, width=8)
+    """Personaje del canal (spec["mascot"]: bombi | bit | michi | explorador)."""
     blink = (t * 10) % 37 < 1.2
-    for ex in (-0.38, 0.38):
-        x = cx + ex * s
-        if blink: d.line([x - s * .15, by - s * .15, x + s * .15, by - s * .15], fill=BLACK, width=8)
-        else:
-            d.ellipse([x - s * .18, by - s * .38, x + s * .18, by + s * .02], fill=WHITE, outline=BLACK, width=5)
-            d.ellipse([x - s * .08 + look * s * .06, by - s * .24, x + s * .08 + look * s * .06, by - s * .06], fill=BLACK)
-    d.arc([cx - s * .4, by - s * .05, cx + s * .4, by + s * .55], 20, 160, fill=BLACK, width=8)
-    # sombrero de explorador
-    d.ellipse([cx - s * 1.05, by - s * .95, cx + s * 1.05, by - s * .62], fill=(150, 105, 55), outline=BLACK, width=6)
-    d.chord([cx - s * .62, by - s * 1.45, cx + s * .62, by - s * .45], 180, 360, fill=(185, 135, 75), outline=BLACK, width=6)
-    d.rectangle([cx - s * .6, by - s * .98, cx + s * .6, by - s * .86], fill=(120, 40, 30))
-    d.line([cx - s * .95, by + s * .2, cx - s * 1.35, by - s * .25 + 15 * math.sin(t * 7)], fill=BLACK, width=10)
-    d.line([cx + s * .95, by + s * .2, cx + s * 1.35, by - s * .25 - 15 * math.sin(t * 7)], fill=BLACK, width=10)
+    sz = int(s * 4.6)
+    sp = _M.sprite(MASCOT, blink).resize((sz, sz), Image.LANCZOS)
+    sp = sp.rotate(5 * math.sin(t * 3), resample=Image.BICUBIC)
+    by = cy + 10 * math.sin(t * 5)
+    img.alpha_composite(sp, (int(cx - sz / 2), int(by - sz / 2)))
 
 def badge(img, cx, y, top, big, p):
     if p <= 0: return

@@ -10,6 +10,13 @@ Canales: ES @DatoCuriosoAlDia (Studio channel UCQSD9jhIpHl4LdaPR8BL8vQ) · EN @C
 - X vs Y (30–45 s): comparación de dos cosas (animales, planetas, países, inventos) en 3–4 rondas con números.
 Todos se hacen con pipeline/top5.py: en las escenas "rank" es opcional; sin rank se puede usar "tag" (texto arriba, ej. "MITO", "RONDA 1") y "badge_top"/"badge_big" son opcionales.
 
+## Personajes (rotar)
+En el spec de render poner "mascot": "bombi" | "bit" | "michi" (dibujados en pipeline/mascots.py).
+- michi (gato curioso): animales, naturaleza, océanos, dinosaurios.
+- bit (robot): tecnología, inventos, espacio, ciencia.
+- bombi (bombillo): cuerpo humano, historia, comida, mitos, países y temas generales.
+No repetir el personaje del video anterior (si el tema empata, prioriza la rotación). Anotarlo en historial.md.
+
 ## Formato TOP 5 en cuenta regresiva ("5 cosas que no sabías de…", "5 países que…")
 - Gancho (#1 te va a sorprender) → #5 → #4 → #3 → #2 → #1 → giro final → CTA. 40–60 s de voz.
 - Si el tema es de países/lugares: usar `pipeline/top5.py` (mapas con zoom, país resaltado, aro rojo, badge con el dato, mascota explorador, subtítulos amarillos).
