@@ -37,6 +37,6 @@ Herramientas mcp__remote-devices__Claude_Browser__*. Por cada idioma:
    const fi=q(document,'input[type=file]').filter(e=>(e.accept||'').includes('video')||e.name==='Filedata');
    const b=await (await fetch('https://raw.githubusercontent.com/fidohr0822-hub/shorts-curiosidades/main/videos/<ARCHIVO>')).blob();
    const dt=new DataTransfer(); dt.items.add(new File([b],'v.mp4',{type:'video/mp4'})); fi[0].files=dt.files; fi[0].dispatchEvent(new Event('change',{bubbles:true}));
-3. Screenshot. Clic en el campo Título, ctrl+a, escribir título. Clic en el campo Descripción (confirmar con screenshot que quedó escrita), escribir descripción.
+3. Screenshot. Clic en el campo Título, ctrl+a, escribir título. Ojo: al escribir #shorts en el título se abre un desplegable de hashtags que tapa la Descripción; hacer clic en la Descripción, screenshot para confirmar el foco, y luego escribir. Clic en el campo Descripción (confirmar con screenshot que quedó escrita), escribir descripción.
 4. javascript_exec: q(document,'tp-yt-paper-radio-button[name=VIDEO_MADE_FOR_KIDS_NOT_MFK]')[0].click(); luego 3 veces q(document,'#next-button')[0].click() con 2 s de espera;
    q(document,'tp-yt-paper-radio-button[name=PUBLIC]')[0].click(); q(document,'#done-button')[0].click(); esperar 6 s y leer el link youtube.com/shorts/... de los <a>.
