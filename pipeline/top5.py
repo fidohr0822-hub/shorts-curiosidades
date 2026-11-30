@@ -4,6 +4,9 @@
 # escena world:   {"type":"world","countries":[NAME...],"center":[lon,lat],"span":lat_deg}
 # escena country: {"type":"country","name":NAME(Natural Earth NAME),"label","rank",
 #                  "badge_top","badge_big","span_start","span_end"}
+# escena emoji:   {"type":"emoji","emoji":"1f419","label","rank","badge_top","badge_big","bg":[r,g,b]}  (temas no geográficos)
+# escena hook con emojis: {"type":"emoji_grid","emojis":["1f419",...],"bg":[r,g,b]}
+#   emoji = código Twemoji (https://github.com/jdecked/twemoji, CC-BY 4.0: poner "Emojis: Twemoji (CC-BY 4.0)" en la descripción)
 # escena cta:     {"type":"cta"}
 import json, sys, math, subprocess, os
 import numpy as np
@@ -124,6 +127,44 @@ def badge(img, cx, y, top, big, p):
     text_c(d, cx, y + 22 * sc, top, int(54 * sc), BLACK, 0, w - 40)
     text_c(d, cx, y + 88 * sc, big, int(120 * sc), (230, 40, 40), 0, w - 40)
 
+# ---------- emojis / fondos ----------
+import urllib.request, tempfile
+_EMO = {}
+def emoji_img(code, size):
+    key = (code, size)
+    if key not in _EMO:
+        d = os.path.join(tempfile.gettempdir(), "twemoji"); os.makedirs(d, exist_ok=True)
+        svg = os.path.join(d, code + ".svg"); png = os.path.join(d, f"{code}_{size}.png")
+        if not os.path.exists(svg):
+            urllib.request.urlretrieve(f"https://raw.githubusercontent.com/jdecked/twemoji/main/assets/svg/{code}.svg", svg)
+        subprocess.run(["rsvg-convert", "-w", str(size), "-h", str(size), svg, "-o", png], check=True)
+        _EMO[key] = Image.open(png).convert("RGBA")
+    return _EMO[key]
+
+_BG = {}
+def bg_img(color):
+    color = tuple(color)
+    if color not in _BG:
+        yy, xx = np.mgrid[0:H, 0:W]
+        r = np.clip(np.sqrt((xx - W / 2) ** 2 + (yy - H * .45) ** 2) / (H * .7), 0, 1)[..., None]
+        c = np.array(color, np.float32)
+        _BG[color] = Image.fromarray(np.clip(c * 1.25 * (1 - r) + c * 0.35 * r, 0, 255).astype(np.uint8))
+    return _BG[color]
+
+PART = rng.uniform(0, 1, (40, 4))
+def fancy_bg(color, t):
+    img = bg_img(color).copy().convert("RGBA")
+    rays = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(rays)
+    cx, cy = W / 2, 860
+    for k in range(16):
+        a0 = k * math.pi / 8 + t * 0.25
+        d.polygon([(cx, cy), (cx + 2000 * math.cos(a0), cy + 2000 * math.sin(a0)), (cx + 2000 * math.cos(a0 + .12), cy + 2000 * math.sin(a0 + .12))], fill=(255, 255, 255, 22))
+    for px, py, ps, pv in PART:
+        x = px * W; y = (py * H - t * 60 * (0.5 + pv)) % H; r = 4 + ps * 8
+        d.ellipse([x - r, y - r, x + r, y + r], fill=(255, 255, 255, 60))
+    img.alpha_composite(rays)
+    return img
+
 # ---------- timeline ----------
 starts = np.cumsum([0] + DURS)
 TOTAL = float(starts[-1]) + 0.8
@@ -145,6 +186,8 @@ for sc in scenes:
     else:
         prep.append(None)
 
+DEFAULT_BG = next((sc["bg"] for sc in scenes if "bg" in sc), [40, 90, 200])
+
 def cam(base, Z, p, zoom_to):
     bw, bh = base.size
     z = 1 + (zoom_to - 1) * ease(p / 0.55)
@@ -161,12 +204,43 @@ def frame(t):
     sc, lt, D = scenes[i], t - starts[i], DURS[i]
     p = lt / D
     if sc["type"] == "cta":
-        src = next(k for k in range(i - 1, -1, -1) if prep[k])
-        base, _, Z, _ = prep[src]
-        img, _ = cam(base, Z, 1, Z); img = img.filter(ImageFilter.GaussianBlur(14)).convert("RGBA")
+        src = next((k for k in range(i - 1, -1, -1) if prep[k]), None)
+        if src is None: img = fancy_bg(DEFAULT_BG, t)
+        else:
+            base, _, Z, _ = prep[src]
+            img, _ = cam(base, Z, 1, Z); img = img.filter(ImageFilter.GaussianBlur(14)).convert("RGBA")
         d = ImageDraw.Draw(img)
         mascot(img, W / 2, 760, 190, t)
         text_c(d, W / 2, 1000, spec["handle"], int(96 * pop(lt / .5)), YEL, 10)
+        return img
+    if sc["type"] in ("emoji", "emoji_grid"):
+        img = fancy_bg(sc.get("bg", DEFAULT_BG), t); d = ImageDraw.Draw(img)
+        if sc["type"] == "emoji_grid":
+            em = sc["emojis"]
+            for j, code in enumerate(em):
+                a = (lt - j * .2) / .35
+                if a <= 0: continue
+                sz = int(230 * pop(a)); e = emoji_img(code, 460).resize((sz, sz), Image.LANCZOS)
+                col, row = j % 3, j // 3
+                n_row = 3 if row == 0 else len(em) - 3
+                x = W / 2 + (col - (n_row - 1) / 2) * 300; y = 640 + row * 330 + 15 * math.sin(t * 4 + j)
+                img.alpha_composite(e, (int(x - sz / 2), int(y - sz / 2)))
+            text_c(d, W / 2, 150, spec["hook_text"], 104, YEL, 12)
+            mascot(img, W - 200, 1270, 100, t, -1)
+        else:
+            a = (lt - .1) / .4
+            if a > 0:
+                sz = int(560 * pop(a)); e = emoji_img(sc["emoji"], 560).resize((sz, sz), Image.LANCZOS)
+                e = e.rotate(6 * math.sin(t * 3), resample=Image.BICUBIC, expand=True)
+                img.alpha_composite(e, (int(W / 2 - e.width / 2), int(980 - e.height / 2 + 12 * math.sin(t * 4))))
+            text_c(d, W / 2, 1220, sc["label"], 84, WHITE, 10, 900)
+            f = font(150); d.text((90, 230), "#%d" % sc["rank"], font=f, fill=WHITE, stroke_width=12, stroke_fill=BLACK)
+            badge(img, W / 2 + 60, 420, sc["badge_top"], sc["badge_big"], (lt - 0.4) / 0.4)
+            mascot(img, W - 150, 1330, 80, t, -1)
+        chunks = spec["caps"][i]; spd = max(D - 0.35, .3) / len(chunks)
+        k = min(int(lt / spd), len(chunks) - 1); s_ = chunks[k]
+        hlt = any(c.isdigit() for c in s_) or s_.startswith("#")
+        text_c(d, W / 2, 1480, s_, int(110 * pop((lt - k * spd) / .15)), YEL if hlt else WHITE, 12)
         return img
     base, to_px, Z, pins = prep[i]
     img, box = cam(base, Z, p, Z if sc["type"] == "country" else 1.15)

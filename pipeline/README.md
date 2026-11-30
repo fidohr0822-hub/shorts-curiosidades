@@ -6,7 +6,11 @@ Canales: ES @DatoCuriosoAlDia (Studio channel UCQSD9jhIpHl4LdaPR8BL8vQ) · EN @C
 - Gancho (#1 te va a sorprender) → #5 → #4 → #3 → #2 → #1 → giro final → CTA. 40–60 s de voz.
 - Si el tema es de países/lugares: usar `pipeline/top5.py` (mapas con zoom, país resaltado, aro rojo, badge con el dato, mascota explorador, subtítulos amarillos).
   Ejemplo completo en `pipeline/examples/top5_sin-ejercito_*` (spec de voz + spec de render por idioma). Nombres de país = campo NAME de pipeline/data/countries.geojson.
-- Si el tema no es geográfico: hacer un render propio inspirado en top5.py (mismo estilo: #N grande, badge, mascota, subtítulos), dibujando con código. Sin imágenes de terceros.
+- Si el tema NO es geográfico (animales, cuerpo humano, espacio, comida, tecnología, historia, récords, inventos…): usar también `pipeline/top5.py`
+  con escenas `emoji_grid` (gancho) y `emoji` (cada puesto), eligiendo un color de fondo distinto por escena. Los emojis son Twemoji (código hex, ej. 1f419 = pulpo;
+  lista en https://github.com/jdecked/twemoji/tree/main/assets/svg). Licencia CC-BY 4.0: añadir "Emojis: Twemoji (CC-BY 4.0)" al final de la descripción.
+- Se pueden mezclar escenas de mapa y de emoji en el mismo video.
+- VARIEDAD: máximo 2 videos de países/mapas por semana; el resto de otros temas. Revisa historial.md para alternar categorías.
 
 ## Pasos
 1. Setup: `pip install --break-system-packages kokoro-onnx soundfile` y descargar a `models/`:
