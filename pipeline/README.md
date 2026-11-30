@@ -1,17 +1,30 @@
 # Pipeline diario de Shorts (ES + EN)
 
-Canales: ES @DatoCuriosoAlDia (Windsor youtube account 136856) · EN @CuriousFactADay (account 136853).
+Canales: ES @DatoCuriosoAlDia (Studio channel UCQSD9jhIpHl4LdaPR8BL8vQ) · EN @CuriousFactADay (Studio channel UCoVeDKEemaZ7o9cisXS5tyg).
 
+## Formato principal: TOP 5 en cuenta regresiva ("5 cosas que no sabías de…", "5 países que…")
+- Gancho (#1 te va a sorprender) → #5 → #4 → #3 → #2 → #1 → giro final → CTA. 40–60 s de voz.
+- Si el tema es de países/lugares: usar `pipeline/top5.py` (mapas con zoom, país resaltado, aro rojo, badge con el dato, mascota explorador, subtítulos amarillos).
+  Ejemplo completo en `pipeline/examples/top5_sin-ejercito_*` (spec de voz + spec de render por idioma). Nombres de país = campo NAME de pipeline/data/countries.geojson.
+- Si el tema no es geográfico: hacer un render propio inspirado en top5.py (mismo estilo: #N grande, badge, mascota, subtítulos), dibujando con código. Sin imágenes de terceros.
+
+## Pasos
 1. Setup: `pip install --break-system-packages kokoro-onnx soundfile` y descargar a `models/`:
    - https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx -> models/kokoro.onnx
    - https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin -> models/voices.bin
-2. Escribir `out/spec.json` con: {"topic", "es":{"lines":[4 frases],"caps":[[chunks por frase]],"title","description","tags"}, "en":{...}}.
-   Números escritos en palabras dentro de "lines" (para la voz) y en cifras dentro de "caps".
-3. `python3 pipeline/tts.py out/spec.json`
-4. Visuales: escribir un render para el tema tomando `render_venus_example.py` como plantilla
-   (1080x1920, 30 fps, subtítulos grandes amarillos/blancos, 4 escenas, música original generada con numpy, sin imágenes de terceros).
-5. Guardar en `videos/AAAA-MM-DD_<slug>_<lang>.mp4`, commit y push a main.
-6. Subir con Windsor `upload_video` usando la URL raw:
-   https://raw.githubusercontent.com/fidohr0822-hub/shorts-curiosidades/main/videos/<archivo>
-   privacy_status=private, publish_at=18:00 hora Bogotá (-05:00), made_for_kids=false, category_id=27.
-7. Registrar el tema en `historial.md` para no repetir.
+2. `out/spec.json` = {"es":{"lines":[...]}, "en":{"lines":[...]}} (números en palabras) → `python3 pipeline/tts.py out/spec.json`
+3. `python3 pipeline/music.py <segundos+5> out/music.wav <semilla>`
+4. `python3 pipeline/top5.py out/render_es.json out/voice_es.wav out/durs_es.json out/music.wav out/x_es.mp4` (igual EN). NO correr ES y EN en paralelo (memoria).
+5. Revisar 4–8 fotogramas, guardar en `videos/AAAA-MM-DD_<slug>_<lang>.mp4`, commit y push.
+
+## Subida (desde el navegador integrado del PC de Fido; la API de YouTube da rate-limit)
+Herramientas mcp__remote-devices__Claude_Browser__*. Por cada idioma:
+1. navigate a https://studio.youtube.com/channel/<CHANNEL_ID>/videos/upload?d=ud y esperar ~6 s.
+2. javascript_exec (buscar inputs dentro de shadow DOM):
+   function q(root,sel){let r=[];const w=(n)=>{if(!n)return;if(n.querySelectorAll){n.querySelectorAll(sel).forEach(e=>r.push(e));n.querySelectorAll('*').forEach(e=>{if(e.shadowRoot)w(e.shadowRoot)})}};w(root);return r}
+   const fi=q(document,'input[type=file]').filter(e=>(e.accept||'').includes('video')||e.name==='Filedata');
+   const b=await (await fetch('https://raw.githubusercontent.com/fidohr0822-hub/shorts-curiosidades/main/videos/<ARCHIVO>')).blob();
+   const dt=new DataTransfer(); dt.items.add(new File([b],'v.mp4',{type:'video/mp4'})); fi[0].files=dt.files; fi[0].dispatchEvent(new Event('change',{bubbles:true}));
+3. Screenshot. Clic en el campo Título, ctrl+a, escribir título. Clic en el campo Descripción (confirmar con screenshot que quedó escrita), escribir descripción.
+4. javascript_exec: q(document,'tp-yt-paper-radio-button[name=VIDEO_MADE_FOR_KIDS_NOT_MFK]')[0].click(); luego 3 veces q(document,'#next-button')[0].click() con 2 s de espera;
+   q(document,'tp-yt-paper-radio-button[name=PUBLIC]')[0].click(); q(document,'#done-button')[0].click(); esperar 6 s y leer el link youtube.com/shorts/... de los <a>.
