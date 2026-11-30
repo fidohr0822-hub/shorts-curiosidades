@@ -233,10 +233,11 @@ def frame(t):
                 sz = int(560 * pop(a)); e = emoji_img(sc["emoji"], 560).resize((sz, sz), Image.LANCZOS)
                 e = e.rotate(6 * math.sin(t * 3), resample=Image.BICUBIC, expand=True)
                 img.alpha_composite(e, (int(W / 2 - e.width / 2), int(980 - e.height / 2 + 12 * math.sin(t * 4))))
-            text_c(d, W / 2, 1220, sc["label"], 84, WHITE, 10, 900)
-            f = font(150); d.text((90, 230), "#%d" % sc["rank"], font=f, fill=WHITE, stroke_width=12, stroke_fill=BLACK)
-            badge(img, W / 2 + 60, 420, sc["badge_top"], sc["badge_big"], (lt - 0.4) / 0.4)
-            mascot(img, W - 150, 1330, 80, t, -1)
+            text_c(d, W / 2, 1215, sc["label"], 84, WHITE, 10, 780)
+            if sc.get("rank"): d.text((90, 230), "#%d" % sc["rank"], font=font(150), fill=WHITE, stroke_width=12, stroke_fill=BLACK)
+            elif sc.get("tag"): text_c(d, W / 2, 230, sc["tag"], 90, YEL, 10)
+            if sc.get("badge_big"): badge(img, W / 2 + (60 if sc.get("rank") else 0), 420 if sc.get("rank") or sc.get("tag") else 300, sc.get("badge_top", ""), sc["badge_big"], (lt - 0.4) / 0.4)
+            mascot(img, W - 140, 1395, 75, t, -1)
         chunks = spec["caps"][i]; spd = max(D - 0.35, .3) / len(chunks)
         k = min(int(lt / spd), len(chunks) - 1); s_ = chunks[k]
         hlt = any(c.isdigit() for c in s_) or s_.startswith("#")
@@ -259,9 +260,9 @@ def frame(t):
         d.ellipse([x - rr, y - rr, x + rr, y + rr], outline=(230, 40, 40), width=9)
         d.polygon([(x - 22, y - rr - 40), (x + 22, y - rr - 40), (x, y - rr - 6)], fill=(230, 40, 40), outline=BLACK)
         text_c(d, x, y - rr - 125, sc["label"], 72, WHITE, 8, 900)
-        rk = "#%d" % sc["rank"]
-        f = font(150); d.text((90, 230), rk, font=f, fill=WHITE, stroke_width=12, stroke_fill=BLACK)
-        badge(img, W / 2 + 60, 420, sc["badge_top"], sc["badge_big"], (lt - 0.4) / 0.4)
+        if sc.get("rank"): d.text((90, 230), "#%d" % sc["rank"], font=font(150), fill=WHITE, stroke_width=12, stroke_fill=BLACK)
+        elif sc.get("tag"): text_c(d, W / 2, 230, sc["tag"], 90, YEL, 10)
+        if sc.get("badge_big"): badge(img, W / 2 + (60 if sc.get("rank") else 0), 420 if sc.get("rank") or sc.get("tag") else 300, sc.get("badge_top", ""), sc["badge_big"], (lt - 0.4) / 0.4)
         mx = W - 170 if x < W * 0.55 else 170
         mascot(img, mx, 1240, 95, t, -1 if mx > W / 2 else 1)
     # subtítulos

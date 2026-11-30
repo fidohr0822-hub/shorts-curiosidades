@@ -2,7 +2,15 @@
 
 Canales: ES @DatoCuriosoAlDia (Studio channel UCQSD9jhIpHl4LdaPR8BL8vQ) · EN @CuriousFactADay (Studio channel UCoVeDKEemaZ7o9cisXS5tyg).
 
-## Formato principal: TOP 5 en cuenta regresiva ("5 cosas que no sabías de…", "5 países que…")
+## Formatos (rotar; nunca el mismo formato dos veces seguidas; top 5 ≈ la mitad de los videos)
+- TOP 5 en cuenta regresiva (40–60 s): ver abajo.
+- DATO ÚNICO a fondo (25–35 s): un dato impactante explicado en 4–6 escenas (como el pulpo/Venus).
+- MITO vs REALIDAD (30–45 s): 3 mitos populares desmentidos con datos ("tag": "MITO"/"REALIDAD").
+- ¿QUÉ PASARÍA SI…? (30–45 s): escenario hipotético explicado con ciencia real y verificable.
+- X vs Y (30–45 s): comparación de dos cosas (animales, planetas, países, inventos) en 3–4 rondas con números.
+Todos se hacen con pipeline/top5.py: en las escenas "rank" es opcional; sin rank se puede usar "tag" (texto arriba, ej. "MITO", "RONDA 1") y "badge_top"/"badge_big" son opcionales.
+
+## Formato TOP 5 en cuenta regresiva ("5 cosas que no sabías de…", "5 países que…")
 - Gancho (#1 te va a sorprender) → #5 → #4 → #3 → #2 → #1 → giro final → CTA. 40–60 s de voz.
 - Si el tema es de países/lugares: usar `pipeline/top5.py` (mapas con zoom, país resaltado, aro rojo, badge con el dato, mascota explorador, subtítulos amarillos).
   Ejemplo completo en `pipeline/examples/top5_sin-ejercito_*` (spec de voz + spec de render por idioma). Nombres de país = campo NAME de pipeline/data/countries.geojson.
