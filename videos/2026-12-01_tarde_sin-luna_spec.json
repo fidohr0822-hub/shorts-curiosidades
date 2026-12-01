@@ -1,0 +1,178 @@
+{
+ "es": {
+  "lines": [
+   "¿Y si esta noche la Luna desapareciera? La Tierra cambiaría más de lo que imaginas.",
+   "Primero, las mareas. Solo quedaría la marea del Sol, y serían más o menos un tercio de las de hoy.",
+   "Y muchos corales, que se reproducen guiados por la luz de la Luna llena, perderían su señal.",
+   "Segundo, las noches. Serían todas tan oscuras como una noche sin luna.",
+   "Y tercero, lo peor: la Luna estabiliza la inclinación de la Tierra. Sin ella, a lo largo de millones de años, podría tambalearse mucho más, y las estaciones se volverían extremas.",
+   "Lo más loco: la Luna sí se está alejando de nosotros. Unos tres coma ocho centímetros cada año.",
+   "Más o menos lo mismo que crecen tus uñas en un año.",
+   "Sígueme para más datos curiosos."
+  ],
+  "title": "¿Y si la Luna DESAPARECIERA esta noche? 🌕❌ (lo #3 es lo peor) #shorts",
+  "description": "¿Qué pasaría si la Luna desapareciera?\n1. MAREAS: solo quedaría la marea causada por el Sol, cerca de un tercio de la actual (la fuerza de marea solar es ~46% de la lunar).\nMuchos corales, como en la Gran Barrera de Coral, sincronizan su desove masivo con la luz de la Luna llena.\n2. NOCHES: todas serían tan oscuras como una noche sin luna.\n3. INCLINACIÓN: la Luna ayuda a estabilizar el eje de la Tierra (~23,4°). Sin ella, a lo largo de millones de años podría variar mucho más y las estaciones serían extremas.\nGIRO: la Luna se aleja de la Tierra unos 3,8 cm al año (medido con láser desde los reflectores del Apolo), más o menos lo que crecen tus uñas.\n\nFuentes: NASA (eclipse.gsfc.nasa.gov, JPL), Royal Museums Greenwich, Astronomy Magazine.\n\n#datoscuriosos #sabiasque #luna #espacio #ciencia #curiosidades #shorts\n\nEmojis: Twemoji (CC-BY 4.0)"
+ },
+ "render_es": {
+  "handle": "@DatoCuriosoAlDia",
+  "hook_text": "¿Y SI LA LUNA DESAPARECE?",
+  "mascot": "bit",
+  "caps": [
+   [
+    "¿Y SI ESTA NOCHE",
+    "LA LUNA",
+    "DESAPARECIERA?",
+    "LA TIERRA CAMBIARÍA",
+    "MÁS DE LO QUE IMAGINAS"
+   ],
+   [
+    "PRIMERO",
+    "LAS MAREAS",
+    "SOLO QUEDARÍA",
+    "LA MAREA DEL SOL",
+    "UN TERCIO",
+    "DE LAS DE HOY"
+   ],
+   [
+    "MUCHOS CORALES",
+    "SE REPRODUCEN",
+    "CON LA LUNA LLENA",
+    "Y PERDERÍAN",
+    "SU SEÑAL"
+   ],
+   [
+    "SEGUNDO",
+    "LAS NOCHES",
+    "SERÍAN TODAS",
+    "MUY OSCURAS",
+    "COMO SIN LUNA"
+   ],
+   [
+    "Y TERCERO",
+    "LO PEOR",
+    "LA LUNA ESTABILIZA",
+    "LA INCLINACIÓN",
+    "DE LA TIERRA",
+    "SIN ELLA",
+    "PODRÍA TAMBALEARSE",
+    "Y LAS ESTACIONES",
+    "SERÍAN EXTREMAS"
+   ],
+   [
+    "LO MÁS LOCO",
+    "LA LUNA",
+    "SE ESTÁ ALEJANDO",
+    "3,8 CM",
+    "CADA AÑO"
+   ],
+   [
+    "LO MISMO",
+    "QUE CRECEN",
+    "TUS UÑAS",
+    "EN UN AÑO"
+   ],
+   [
+    "SÍGUEME",
+    "PARA MÁS DATOS"
+   ]
+  ],
+  "scenes": [
+   {
+    "type": "emoji_grid",
+    "emojis": [
+     "1f315",
+     "1f30d",
+     "1f30a",
+     "1f311"
+    ],
+    "bg": [
+     25,
+     30,
+     80
+    ]
+   },
+   {
+    "type": "emoji",
+    "emoji": "1f30a",
+    "label": "MAREAS",
+    "tag": "1. MAREAS",
+    "badge_top": "QUEDARÍA SOLO",
+    "badge_big": "1/3",
+    "bg": [
+     20,
+     90,
+     170
+    ]
+   },
+   {
+    "type": "emoji",
+    "emoji": "1fab8",
+    "label": "CORALES",
+    "tag": "1. MAREAS",
+    "badge_top": "SE GUÍAN POR LA",
+    "badge_big": "LUNA LLENA",
+    "bg": [
+     200,
+     70,
+     90
+    ]
+   },
+   {
+    "type": "emoji",
+    "emoji": "1f311",
+    "label": "NOCHES OSCURAS",
+    "tag": "2. NOCHES",
+    "badge_top": "SIEMPRE",
+    "badge_big": "SIN LUNA",
+    "bg": [
+     30,
+     30,
+     50
+    ]
+   },
+   {
+    "type": "emoji",
+    "emoji": "1f30f",
+    "label": "ESTACIONES",
+    "tag": "3. INCLINACIÓN",
+    "badge_top": "HOY ESTÁ EN",
+    "badge_big": "23,4°",
+    "bg": [
+     200,
+     110,
+     30
+    ]
+   },
+   {
+    "type": "emoji",
+    "emoji": "1f315",
+    "label": "SE ALEJA",
+    "tag": "GIRO FINAL",
+    "badge_top": "CADA AÑO",
+    "badge_big": "3,8 CM",
+    "bg": [
+     90,
+     40,
+     160
+    ]
+   },
+   {
+    "type": "emoji",
+    "emoji": "1f485",
+    "label": "COMO TUS UÑAS",
+    "tag": "GIRO FINAL",
+    "badge_top": "CRECEN",
+    "badge_big": "~4 CM/AÑO",
+    "bg": [
+     30,
+     140,
+     110
+    ]
+   },
+   {
+    "type": "cta"
+   }
+  ]
+ },
+ "topic": "¿Qué pasaría si…? Sin Luna: mareas 1/3, corales, noches oscuras, inclinación inestable; giro: se aleja 3,8 cm/año como las uñas"
+}
