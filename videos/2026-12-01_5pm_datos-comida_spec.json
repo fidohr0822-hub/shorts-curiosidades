@@ -1,0 +1,184 @@
+{
+ "es": {
+  "lines": [
+   "Cinco datos de comida que te van a volar la cabeza. Y el número uno puede durar miles de años sin echarse a perder.",
+   "Número cinco: el maní no es un fruto seco. Es una legumbre, de la misma familia que los frijoles y las lentejas.",
+   "Número cuatro: para la botánica, la fresa no es una baya... pero el plátano sí lo es.",
+   "Número tres: antes, las zanahorias eran sobre todo moradas o amarillas. Las naranjas se popularizaron en los Países Bajos, hace unos cuatrocientos años.",
+   "Número dos: en mil ochocientos treinta y cuatro, el kétchup se vendía como medicina, en pastillas de tomate.",
+   "Y el número uno: la miel. En tumbas egipcias se encontró miel de unos tres mil años, y seguía siendo comestible.",
+   "Y lo más loco: una abeja produce en toda su vida apenas una doceava parte de una cucharadita de miel.",
+   "Sígueme para más datos curiosos."
+  ],
+  "title": "5 datos de COMIDA que te vuelan la cabeza 🍯🥜 (el #1 dura 3.000 años) #shorts",
+  "description": "#5 El maní (cacahuate) no es un fruto seco: es una legumbre, de la familia de los frijoles y las lentejas.\n#4 Para la botánica, la fresa no es una baya… pero el plátano sí lo es.\n#3 Las zanahorias eran sobre todo moradas o amarillas; las naranjas se popularizaron en los Países Bajos en el siglo XVII.\n#2 En 1834 el kétchup se vendía como medicina: las \"pastillas de tomate\" del Dr. John Cook Bennett.\n#1 En tumbas egipcias se halló miel de unos 3.000 años que seguía siendo comestible.\nY una abeja produce en toda su vida apenas 1/12 de cucharadita de miel.\n\nFuentes: Smithsonian Magazine, Live Science, Universidad de Australia Occidental (The Conversation), Popular Science, Indiana DNR.\n\n#shorts #datoscuriosos #comida #sabiasque #curiosidades #miel\n\nEmojis: Twemoji (CC-BY 4.0)"
+ },
+ "topic": "Top 5: datos de comida (maní legumbre, plátano baya/fresa no, zanahorias moradas, kétchup medicina 1834, miel de 3.000 años; giro: abeja 1/12 cdta.)",
+ "render": {
+  "handle": "@DatoCuriosoAlDia",
+  "hook_text": "5 DATOS DE COMIDA",
+  "mascot": "bombi",
+  "caps": [
+   [
+    "5 DATOS DE COMIDA",
+    "QUE TE VAN A",
+    "VOLAR LA CABEZA",
+    "Y EL #1",
+    "DURA MILES DE AÑOS"
+   ],
+   [
+    "#5",
+    "EL MANÍ",
+    "NO ES UN FRUTO SECO",
+    "ES UNA LEGUMBRE",
+    "COMO LOS FRIJOLES",
+    "Y LAS LENTEJAS"
+   ],
+   [
+    "#4",
+    "PARA LA BOTÁNICA",
+    "LA FRESA",
+    "NO ES UNA BAYA",
+    "PERO EL PLÁTANO",
+    "¡SÍ LO ES!"
+   ],
+   [
+    "#3",
+    "LAS ZANAHORIAS",
+    "ERAN MORADAS",
+    "O AMARILLAS",
+    "LAS NARANJAS",
+    "SE POPULARIZARON",
+    "EN LOS PAÍSES BAJOS",
+    "HACE 400 AÑOS"
+   ],
+   [
+    "#2",
+    "EN 1834",
+    "EL KÉTCHUP",
+    "SE VENDÍA",
+    "COMO MEDICINA",
+    "EN PASTILLAS",
+    "DE TOMATE"
+   ],
+   [
+    "Y EL #1",
+    "LA MIEL",
+    "EN TUMBAS EGIPCIAS",
+    "HALLARON MIEL",
+    "DE 3.000 AÑOS",
+    "¡Y SEGUÍA",
+    "COMESTIBLE!"
+   ],
+   [
+    "Y LO MÁS LOCO",
+    "UNA ABEJA",
+    "PRODUCE EN SU VIDA",
+    "SOLO 1/12",
+    "DE CUCHARADITA"
+   ],
+   [
+    "SÍGUEME",
+    "PARA MÁS DATOS"
+   ]
+  ],
+  "scenes": [
+   {
+    "type": "emoji_grid",
+    "emojis": [
+     "1f95c",
+     "1f353",
+     "1f955",
+     "1f345",
+     "1f36f",
+     "1f34c"
+    ],
+    "bg": [
+     230,
+     120,
+     30
+    ]
+   },
+   {
+    "type": "emoji",
+    "emoji": "1f95c",
+    "label": "EL MANÍ",
+    "rank": 5,
+    "badge_top": "EN REALIDAD ES UNA",
+    "badge_big": "LEGUMBRE",
+    "bg": [
+     150,
+     90,
+     40
+    ]
+   },
+   {
+    "type": "emoji",
+    "emoji": "1f34c",
+    "label": "EL PLÁTANO",
+    "rank": 4,
+    "badge_top": "EL PLÁTANO ES UNA",
+    "badge_big": "BAYA",
+    "bg": [
+     200,
+     40,
+     70
+    ]
+   },
+   {
+    "type": "emoji",
+    "emoji": "1f955",
+    "label": "LA ZANAHORIA",
+    "rank": 3,
+    "badge_top": "ANTES ERA",
+    "badge_big": "MORADA",
+    "bg": [
+     110,
+     40,
+     150
+    ]
+   },
+   {
+    "type": "emoji",
+    "emoji": "1f345",
+    "label": "EL KÉTCHUP",
+    "rank": 2,
+    "badge_top": "MEDICINA EN",
+    "badge_big": "1834",
+    "bg": [
+     30,
+     130,
+     90
+    ]
+   },
+   {
+    "type": "emoji",
+    "emoji": "1f36f",
+    "label": "LA MIEL",
+    "rank": 1,
+    "badge_top": "COMESTIBLE TRAS",
+    "badge_big": "3.000 AÑOS",
+    "bg": [
+     220,
+     150,
+     20
+    ]
+   },
+   {
+    "type": "emoji",
+    "emoji": "1f41d",
+    "label": "LA ABEJA",
+    "badge_top": "PRODUCE SOLO",
+    "badge_big": "1/12 CDTA.",
+    "bg": [
+     40,
+     90,
+     200
+    ]
+   },
+   {
+    "type": "cta"
+   }
+  ]
+ }
+}
