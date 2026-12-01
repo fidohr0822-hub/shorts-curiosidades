@@ -3,7 +3,7 @@ Videos en ESPAÑOL, 1 al día, de monitos de palitos (motor `pipeline/stickman.p
 
 ## Formato
 - Historias y "¿Qué pasaría si…?" narradas, 30–50 s de voz, 6–9 frases cortas. Gancho en el primer segundo, datos reales verificados con números,
-  giro final y CTA "Sígueme para más historias de palitos".
+  giro final y CTA "Sígueme para más historias" (NUNCA mencionar "palitos" ni "stickman" en la voz).
 - Temas: cuerpo humano, psicología, historia, ciencia, récords, supervivencia, espacio, curiosidades del día a día. Variar categoría cada día.
 - El stickman actúa lo que dice la voz: una escena por frase con una pose distinta (talk, walk, think, tired, nod, surprised, confused, point,
   celebrate, sad, shrug, sleep, run), y apoyos visuales: "counter" para números, "prop" (emoji Twemoji en el suelo), "bubble" (pensamiento),
