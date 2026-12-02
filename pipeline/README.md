@@ -18,6 +18,8 @@ Todos se hacen con pipeline/top5.py: en las escenas "rank" es opcional; sin rank
   "Este animal tiene 3 corazones… y uno se apaga.", "Tu cuerpo hace esto cada noche y no lo sabes.", "Si la Luna desapareciera, esto pasaría en 1 día."
 - Abre un bucle: promete algo que solo se resuelve al final ("…y el último es el más raro"), y cúmplelo.
 - El texto grande de arriba (hook_text) debe aparecer desde el primer fotograma y decir lo mismo que la primera frase, corto (≤ 5 palabras).
+  En top5.py ya no hay fundido de entrada; usa "|" en hook_text para partirlo en 2 líneas grandes (ej. "CLEOPATRA:|MÁS CERCA DEL IPHONE").
+- En la voz escribe los nombres en inglés como se pronuncian (ej. "aifón" para iPhone); en pantalla, la forma normal.
 - Primer fotograma con imagen fuerte y en movimiento (emoji grande, mapa con zoom), nunca una pantalla vacía.
 - Cada 2–4 s algo cambia en pantalla (nueva escena, número, badge). Cero relleno: cada frase aporta un dato.
 - Antes de renderizar, revisa el guion y pregúntate: ¿alguien que va pasando rápido se detendría con la primera frase? Si no, reescríbela.
