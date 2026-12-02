@@ -97,6 +97,10 @@ def text_c(d, xc, y, s, size, fill=WHITE, stroke=10, maxw=W - 100):
     while w > maxw: size -= 4; f = font(size); w = d.textlength(s, font=f)
     d.text((xc - w / 2, y), s, font=f, fill=fill, stroke_width=stroke, stroke_fill=BLACK)
 
+def hook(d):
+    """hook_text; usar "|" para partirlo en 2 líneas grandes."""
+    for j, ln in enumerate(spec["hook_text"].split("|")): text_c(d, W / 2, 120 + j * 135, ln.strip(), 124, YEL, 12)
+
 sys.path.insert(0, HERE)
 import mascots as _M
 MASCOT = spec.get("mascot", "explorador")
@@ -210,14 +214,14 @@ def frame(t):
         if sc["type"] == "emoji_grid":
             em = sc["emojis"]
             for j, code in enumerate(em):
-                a = (lt - j * .2) / .35
+                a = 0.55 + (lt - j * .12) / .35  # visibles desde el 1er fotograma
                 if a <= 0: continue
                 sz = int(230 * pop(a)); e = emoji_img(code, 460).resize((sz, sz), Image.LANCZOS)
                 col, row = j % 3, j // 3
                 n_row = 3 if row == 0 else len(em) - 3
                 x = W / 2 + (col - (n_row - 1) / 2) * 300; y = 640 + row * 330 + 15 * math.sin(t * 4 + j)
                 img.alpha_composite(e, (int(x - sz / 2), int(y - sz / 2)))
-            text_c(d, W / 2, 150, spec["hook_text"], 104, YEL, 12)
+            hook(d)
             mascot(img, W - 200, 1270, 100, t, -1)
         else:
             a = (lt - .1) / .4
@@ -243,7 +247,7 @@ def frame(t):
             x, y = map_xy(pt, box); a = ease((lt - j * .25) / .3)
             if a <= 0: continue
             r = 22 * pop(a); d.ellipse([x - r, y - r, x + r, y + r], fill=(230, 40, 40), outline=WHITE, width=5)
-        text_c(d, W / 2, 150, spec["hook_text"], 104, YEL, 12)
+        hook(d)
         mascot(img, W - 200, 1250, 105, t, -1)
     else:
         x, y = map_xy(pins[0], box)
@@ -273,7 +277,7 @@ ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "
 for n in range(N):
     t = n / FPS
     im = frame(t).convert("RGB")
-    fade = min(1, t / 0.25, (TOTAL - t) / 0.4)
+    fade = min(1, (TOTAL - t) / 0.4)  # sin fundido de entrada: el gancho se ve desde el 1er fotograma
     if fade < 1: im = Image.fromarray((np.asarray(im, np.float32) * max(fade, 0)).astype(np.uint8))
     ff.stdin.write(im.tobytes())
 ff.stdin.close(); ff.wait()

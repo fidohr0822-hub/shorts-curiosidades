@@ -1,0 +1,172 @@
+{
+ "es": {
+  "lines": [
+   "Cleopatra, más cerca del aifón que de las pirámides. Y falta lo más raro.",
+   "La Gran Pirámide se terminó hacia el dos mil quinientos sesenta antes de Cristo.",
+   "Cleopatra nació unos dos mil quinientos años después.",
+   "Y de ella al primer aifón pasaron solo unos dos mil años.",
+   "Para ella, las pirámides eran más antiguas de lo que ella es para nosotros.",
+   "Y lo más raro: mientras se construían las pirámides, aún vivían mamuts lanudos.",
+   "Sobrevivieron en una isla del Ártico hasta hace unos cuatro mil años.",
+   "Sígueme para más datos curiosos."
+  ],
+  "title": "Cleopatra, más cerca del iPhone que de las pirámides 🤯👑 #shorts",
+  "description": "Cleopatra vivió más cerca del iPhone que de la construcción de la Gran Pirámide:\n• La Gran Pirámide de Guiza (Keops) se terminó hacia el 2560 a. C.\n• Cleopatra VII nació en el 69 a. C. (unos 2.500 años después) y murió en el 30 a. C.\n• Del 30 a. C. al primer iPhone (2007) pasaron unos 2.000 años.\n• Para ella, las pirámides eran más antiguas de lo que ella es para nosotros.\n• Y lo más raro: los últimos mamuts lanudos sobrevivieron en la isla de Wrangel (Ártico) hasta hace unos 4.000 años, cuando las pirámides ya estaban construidas.\n\nFuentes: Encyclopaedia Britannica (\"How was ancient Egypt ancient even to Cleopatra?\", 2025); Britannica (Gran Pirámide de Guiza); estudios sobre los mamuts de la isla de Wrangel (Cell 2024; Quaternary Science Reviews 2019).\n\n#datoscuriosos #sabiasque #historia #cleopatra #egipto #piramides #curiosidades #shorts\n\nEmojis: Twemoji (CC-BY 4.0)"
+ },
+ "render_es": {
+  "handle": "@DatoCuriosoAlDia",
+  "hook_text": "CLEOPATRA:|MÁS CERCA DEL IPHONE",
+  "mascot": "bombi",
+  "caps": [
+   [
+    "CLEOPATRA",
+    "MÁS CERCA",
+    "DEL IPHONE",
+    "QUE DE LAS",
+    "PIRÁMIDES",
+    "Y FALTA",
+    "LO MÁS RARO"
+   ],
+   [
+    "LA GRAN PIRÁMIDE",
+    "SE TERMINÓ",
+    "HACIA",
+    "EL 2560 A.C."
+   ],
+   [
+    "CLEOPATRA",
+    "NACIÓ",
+    "UNOS 2.500 AÑOS",
+    "DESPUÉS"
+   ],
+   [
+    "DE ELLA",
+    "AL PRIMER IPHONE",
+    "SOLO ~2.000",
+    "AÑOS"
+   ],
+   [
+    "PARA ELLA",
+    "LAS PIRÁMIDES",
+    "ERAN MÁS ANTIGUAS",
+    "QUE ELLA",
+    "PARA NOSOTROS"
+   ],
+   [
+    "LO MÁS RARO",
+    "CON LAS PIRÁMIDES",
+    "AÚN VIVÍAN",
+    "MAMUTS",
+    "LANUDOS"
+   ],
+   [
+    "EN UNA ISLA",
+    "DEL ÁRTICO",
+    "HASTA HACE",
+    "~4.000 AÑOS"
+   ],
+   [
+    "SÍGUEME",
+    "PARA MÁS DATOS"
+   ]
+  ],
+  "scenes": [
+   {
+    "type": "emoji_grid",
+    "emojis": [
+     "1f451",
+     "1f4f1",
+     "1f3dc",
+     "1f9a3"
+    ],
+    "bg": [
+     170,
+     110,
+     30
+    ]
+   },
+   {
+    "type": "emoji",
+    "emoji": "1f3dc",
+    "label": "GRAN PIRÁMIDE",
+    "tag": "GUIZA",
+    "badge_top": "TERMINADA",
+    "badge_big": "~2560 A.C.",
+    "bg": [
+     200,
+     140,
+     40
+    ]
+   },
+   {
+    "type": "emoji",
+    "emoji": "1f451",
+    "label": "CLEOPATRA",
+    "tag": "+2.500 AÑOS",
+    "badge_top": "NACE",
+    "badge_big": "69 A.C.",
+    "bg": [
+     110,
+     50,
+     160
+    ]
+   },
+   {
+    "type": "emoji",
+    "emoji": "1f4f1",
+    "label": "PRIMER IPHONE",
+    "tag": "SOLO ~2.000 AÑOS",
+    "badge_top": "LLEGA",
+    "badge_big": "2007",
+    "bg": [
+     30,
+     60,
+     120
+    ]
+   },
+   {
+    "type": "emoji",
+    "emoji": "23f3",
+    "label": "PARA CLEOPATRA",
+    "tag": "PERSPECTIVA",
+    "badge_top": "LAS PIRÁMIDES",
+    "badge_big": "YA ERAN VIEJAS",
+    "bg": [
+     150,
+     40,
+     60
+    ]
+   },
+   {
+    "type": "emoji",
+    "emoji": "1f9a3",
+    "label": "MAMUT LANUDO",
+    "tag": "LO MÁS RARO",
+    "badge_top": "AÚN VIVÍA",
+    "badge_big": "EN ESA ÉPOCA",
+    "bg": [
+     90,
+     70,
+     50
+    ]
+   },
+   {
+    "type": "emoji",
+    "emoji": "1f9ca",
+    "label": "ISLA WRANGEL",
+    "tag": "ÁRTICO",
+    "badge_top": "HASTA HACE",
+    "badge_big": "~4.000 AÑOS",
+    "bg": [
+     40,
+     120,
+     170
+    ]
+   },
+   {
+    "type": "cta"
+   }
+  ]
+ },
+ "topic": "Dato único: Cleopatra más cerca del iPhone que de las pirámides; giro mamuts de Wrangel"
+}
