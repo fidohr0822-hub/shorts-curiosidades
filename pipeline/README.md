@@ -10,6 +10,18 @@ Canales: ES @DatoCuriosoAlDia (Studio channel UCQSD9jhIpHl4LdaPR8BL8vQ) · EN @C
 - X vs Y (30–45 s): comparación de dos cosas (animales, planetas, países, inventos) en 3–4 rondas con números.
 Todos se hacen con pipeline/top5.py: en las escenas "rank" es opcional; sin rank se puede usar "tag" (texto arriba, ej. "MITO", "RONDA 1") y "badge_top"/"badge_big" son opcionales.
 
+
+## GANCHO Y DURACIÓN (lo más importante, según las estadísticas del canal)
+- Duración objetivo: 25–40 s de voz. Mejor corto y muy bueno que largo. Si un top 5 no cabe, haz top 3.
+- La PRIMERA frase (≤ 2 s, máx. 8–9 palabras) decide todo. Debe ser una afirmación chocante o una pregunta que obligue a quedarse,
+  NUNCA una introducción ("Hoy te voy a contar…", "¿Sabías que…?" genérico). Ejemplos del estilo:
+  "Este animal tiene 3 corazones… y uno se apaga.", "Tu cuerpo hace esto cada noche y no lo sabes.", "Si la Luna desapareciera, esto pasaría en 1 día."
+- Abre un bucle: promete algo que solo se resuelve al final ("…y el último es el más raro"), y cúmplelo.
+- El texto grande de arriba (hook_text) debe aparecer desde el primer fotograma y decir lo mismo que la primera frase, corto (≤ 5 palabras).
+- Primer fotograma con imagen fuerte y en movimiento (emoji grande, mapa con zoom), nunca una pantalla vacía.
+- Cada 2–4 s algo cambia en pantalla (nueva escena, número, badge). Cero relleno: cada frase aporta un dato.
+- Antes de renderizar, revisa el guion y pregúntate: ¿alguien que va pasando rápido se detendría con la primera frase? Si no, reescríbela.
+
 ## Personajes (rotar)
 En el spec de render poner "mascot": "bombi" | "bit" | "michi" (dibujados en pipeline/mascots.py).
 - michi (gato curioso): animales, naturaleza, océanos, dinosaurios.
