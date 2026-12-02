@@ -1,0 +1,183 @@
+{
+ "es": {
+  "lines": [
+   "Orca contra tiburón blanco. ¿Quién gana? La vida real ya respondió.",
+   "Ronda uno, tamaño. Orca: hasta nueve metros y más de seis toneladas. Tiburón blanco: unos seis metros y dos toneladas. Punto orca.",
+   "Ronda dos, dientes. El tiburón tiene unos trescientos y los reemplaza toda su vida. La orca, unos cincuenta. Punto tiburón.",
+   "Ronda tres, velocidad. Orca: cincuenta y cinco kilómetros por hora. Tiburón: cuarenta. Punto orca.",
+   "Ronda cuatro, cerebro. El de la orca pesa más de cinco kilos, y caza en equipo. Tres a uno.",
+   "En Sudáfrica, dos orcas, Port y Starboard, cazan tiburones blancos... solo para comerse su hígado.",
+   "Los tiburones huyeron de esa costa. Y en dos mil veinticuatro, una sola orca mató a uno en menos de dos minutos.",
+   "Sígueme para más datos curiosos."
+  ],
+  "title": "ORCA vs TIBURÓN BLANCO 🐋🦈 ¿Quién gana? (la vida real ya respondió) #shorts",
+  "description": "Orca vs tiburón blanco en 4 rondas:\n1. TAMAÑO: la orca mide hasta ~9 m y supera las 6 toneladas; el tiburón blanco, ~6 m y ~2 toneladas. Punto orca.\n2. DIENTES: el tiburón blanco tiene ~300 dientes en varias filas y los reemplaza toda la vida; la orca, ~50. Punto tiburón.\n3. VELOCIDAD: la orca alcanza ~55 km/h; el tiburón blanco, ~40 km/h. Punto orca.\n4. CEREBRO: el de la orca pesa más de 5 kg (unas 4 veces el humano) y caza en grupo con estrategias. 3 a 1.\nVIDA REAL: en Sudáfrica, dos orcas (Port y Starboard) cazan tiburones blancos y se comen su hígado; los tiburones abandonaron zonas como Gansbaai. En 2024 se documentó por primera vez a una sola orca matando a un tiburón blanco en menos de 2 minutos.\n\nFuentes: NOAA Fisheries; Natural History Museum de Londres (2022); Smithsonian Magazine (2024); National Geographic.\n\n#datoscuriosos #sabiasque #orca #tiburon #animales #oceano #curiosidades #shorts\n\nEmojis: Twemoji (CC-BY 4.0)"
+ },
+ "render_es": {
+  "handle": "@DatoCuriosoAlDia",
+  "hook_text": "ORCA VS TIBURÓN",
+  "mascot": "michi",
+  "caps": [
+   [
+    "ORCA",
+    "VS",
+    "TIBURÓN BLANCO",
+    "¿QUIÉN GANA?",
+    "LA VIDA REAL",
+    "YA RESPONDIÓ"
+   ],
+   [
+    "RONDA 1",
+    "TAMAÑO",
+    "ORCA: 9 METROS",
+    "+6 TONELADAS",
+    "TIBURÓN: 6 METROS",
+    "2 TONELADAS",
+    "PUNTO ORCA"
+   ],
+   [
+    "RONDA 2",
+    "DIENTES",
+    "TIBURÓN: ~300",
+    "LOS REEMPLAZA",
+    "TODA SU VIDA",
+    "ORCA: ~50",
+    "PUNTO TIBURÓN"
+   ],
+   [
+    "RONDA 3",
+    "VELOCIDAD",
+    "ORCA: 55 KM/H",
+    "TIBURÓN: 40 KM/H",
+    "PUNTO ORCA"
+   ],
+   [
+    "RONDA 4",
+    "CEREBRO",
+    "ORCA: +5 KILOS",
+    "CAZA EN EQUIPO",
+    "3 A 1"
+   ],
+   [
+    "EN SUDÁFRICA",
+    "DOS ORCAS",
+    "PORT Y STARBOARD",
+    "CAZAN TIBURONES",
+    "SOLO POR",
+    "SU HÍGADO"
+   ],
+   [
+    "LOS TIBURONES",
+    "HUYERON",
+    "DE ESA COSTA",
+    "EN 2024",
+    "UNA SOLA ORCA",
+    "MATÓ A UNO",
+    "EN MENOS DE",
+    "2 MINUTOS"
+   ],
+   [
+    "SÍGUEME",
+    "PARA MÁS DATOS"
+   ]
+  ],
+  "scenes": [
+   {
+    "type": "emoji_grid",
+    "emojis": [
+     "1f40b",
+     "1f19a",
+     "1f988",
+     "1f3c6"
+    ],
+    "bg": [
+     20,
+     70,
+     140
+    ]
+   },
+   {
+    "type": "emoji",
+    "emoji": "1f40b",
+    "label": "TAMAÑO",
+    "tag": "RONDA 1",
+    "badge_top": "ORCA",
+    "badge_big": "9 M · +6 T",
+    "bg": [
+     25,
+     110,
+     180
+    ]
+   },
+   {
+    "type": "emoji",
+    "emoji": "1f988",
+    "label": "DIENTES",
+    "tag": "RONDA 2",
+    "badge_top": "TIBURÓN",
+    "badge_big": "~300",
+    "bg": [
+     150,
+     40,
+     60
+    ]
+   },
+   {
+    "type": "emoji",
+    "emoji": "1f4a8",
+    "label": "VELOCIDAD",
+    "tag": "RONDA 3",
+    "badge_top": "ORCA",
+    "badge_big": "55 KM/H",
+    "bg": [
+     30,
+     140,
+     120
+    ]
+   },
+   {
+    "type": "emoji",
+    "emoji": "1f9e0",
+    "label": "CEREBRO",
+    "tag": "RONDA 4",
+    "badge_top": "MARCADOR",
+    "badge_big": "3 - 1",
+    "bg": [
+     110,
+     50,
+     160
+    ]
+   },
+   {
+    "type": "emoji",
+    "emoji": "1f1ff-1f1e6",
+    "label": "PORT Y STARBOARD",
+    "tag": "VIDA REAL",
+    "badge_top": "SE COMEN",
+    "badge_big": "EL HÍGADO",
+    "bg": [
+     200,
+     90,
+     30
+    ]
+   },
+   {
+    "type": "emoji",
+    "emoji": "23f1",
+    "label": "UNA SOLA ORCA",
+    "tag": "GIRO FINAL",
+    "badge_top": "EN 2024",
+    "badge_big": "< 2 MIN",
+    "bg": [
+     30,
+     30,
+     60
+    ]
+   },
+   {
+    "type": "cta"
+   }
+  ]
+ },
+ "topic": "X vs Y: orca vs tiburón blanco (tamaño, dientes, velocidad, cerebro; giro Port y Starboard)"
+}
