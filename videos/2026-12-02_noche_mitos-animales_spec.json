@@ -1,0 +1,193 @@
+{
+ "es": {
+  "lines": [
+   "Te mintieron sobre estos tres animales.",
+   "Y el último es el mito más famoso del mundo.",
+   "Mito uno: el pez dorado olvida todo en tres segundos.",
+   "Realidad: recuerda durante meses. En experimentos aprendió a empujar una palanca para pedir comida.",
+   "Mito dos: la joroba del camello está llena de agua.",
+   "Realidad: es grasa, hasta treinta y seis kilos. Y aun así puede beber más de cien litros en trece minutos.",
+   "Y el más famoso: el rojo enfurece a los toros.",
+   "Realidad: casi no distinguen el rojo. En una prueba, el toro embistió la tela que se movía, sin importar el color.",
+   "Sígueme para más datos curiosos."
+  ],
+  "title": "Te mintieron sobre estos 3 animales 🐟🐫🐂 (el último es el más famoso) #shorts",
+  "description": "3 mitos de animales que casi todos creen:\nMITO 1: el pez dorado olvida todo en 3 segundos. REALIDAD: recuerda durante meses; en experimentos aprende a empujar una palanca para pedir comida e incluso a esperar la hora de comer.\nMITO 2: la joroba del camello está llena de agua. REALIDAD: es grasa (hasta ~36 kg), que usa como reserva de energía. Aun así, un camello sediento puede beber más de 100 litros en unos 13 minutos.\nMITO 3: el rojo enfurece a los toros. REALIDAD: los toros son dicromáticos y casi no distinguen el rojo; en pruebas (MythBusters, 2007) embistieron la tela que se movía, sin importar su color.\n\nFuentes: Live Science (memoria del pez dorado); Discover Wildlife (BBC); Library of Congress – Everyday Mysteries (joroba del camello); Britannica; Live Science (toros y el color rojo); Mental Floss.\n\n#datoscuriosos #sabiasque #animales #mitos #curiosidades #naturaleza #shorts\n\nEmojis: Twemoji (CC-BY 4.0)"
+ },
+ "render_es": {
+  "handle": "@DatoCuriosoAlDia",
+  "hook_text": "TE MINTIERON|SOBRE ESTOS ANIMALES",
+  "mascot": "michi",
+  "caps": [
+   [
+    "TE MINTIERON",
+    "SOBRE ESTOS",
+    "3 ANIMALES"
+   ],
+   [
+    "Y EL ÚLTIMO",
+    "ES EL MITO",
+    "MÁS FAMOSO"
+   ],
+   [
+    "MITO 1",
+    "EL PEZ DORADO",
+    "OLVIDA TODO",
+    "EN 3 SEGUNDOS"
+   ],
+   [
+    "REALIDAD",
+    "RECUERDA",
+    "DURANTE MESES",
+    "EMPUJA",
+    "UNA PALANCA",
+    "PARA PEDIR COMIDA"
+   ],
+   [
+    "MITO 2",
+    "LA JOROBA",
+    "DEL CAMELLO",
+    "ESTÁ LLENA",
+    "DE AGUA"
+   ],
+   [
+    "REALIDAD",
+    "ES GRASA",
+    "HASTA 36 KILOS",
+    "PERO BEBE",
+    "+100 LITROS",
+    "EN 13 MINUTOS"
+   ],
+   [
+    "Y EL MÁS FAMOSO",
+    "EL ROJO",
+    "ENFURECE",
+    "A LOS TOROS"
+   ],
+   [
+    "REALIDAD",
+    "CASI NO",
+    "VEN EL ROJO",
+    "EMBISTEN",
+    "LO QUE",
+    "SE MUEVE"
+   ],
+   [
+    "SÍGUEME",
+    "PARA MÁS DATOS"
+   ]
+  ],
+  "scenes": [
+   {
+    "type": "emoji_grid",
+    "emojis": [
+     "1f420",
+     "1f42b",
+     "1f402",
+     "274c"
+    ],
+    "bg": [
+     170,
+     40,
+     50
+    ]
+   },
+   {
+    "type": "emoji_grid",
+    "emojis": [
+     "1f402",
+     "1f534",
+     "1f92f",
+     "2753"
+    ],
+    "bg": [
+     40,
+     60,
+     140
+    ]
+   },
+   {
+    "type": "emoji",
+    "emoji": "1f420",
+    "label": "PEZ DORADO",
+    "tag": "MITO 1",
+    "badge_top": "MEMORIA DE",
+    "badge_big": "3 SEGUNDOS",
+    "bg": [
+     200,
+     90,
+     30
+    ]
+   },
+   {
+    "type": "emoji",
+    "emoji": "1f9e0",
+    "label": "RECUERDA MESES",
+    "tag": "REALIDAD",
+    "badge_top": "APRENDE A",
+    "badge_big": "PEDIR COMIDA",
+    "bg": [
+     30,
+     120,
+     90
+    ]
+   },
+   {
+    "type": "emoji",
+    "emoji": "1f42b",
+    "label": "CAMELLO",
+    "tag": "MITO 2",
+    "badge_top": "JOROBA LLENA",
+    "badge_big": "DE AGUA",
+    "bg": [
+     170,
+     120,
+     50
+    ]
+   },
+   {
+    "type": "emoji",
+    "emoji": "1f4a7",
+    "label": "ES GRASA",
+    "tag": "REALIDAD",
+    "badge_top": "BEBE +100 L EN",
+    "badge_big": "13 MIN",
+    "bg": [
+     30,
+     90,
+     160
+    ]
+   },
+   {
+    "type": "emoji",
+    "emoji": "1f402",
+    "label": "TORO",
+    "tag": "MITO 3",
+    "badge_top": "EL ROJO LO",
+    "badge_big": "ENFURECE",
+    "bg": [
+     150,
+     30,
+     40
+    ]
+   },
+   {
+    "type": "emoji",
+    "emoji": "1f6a9",
+    "label": "LO QUE SE MUEVE",
+    "tag": "REALIDAD",
+    "badge_top": "NO EL COLOR:",
+    "badge_big": "EL MOVIMIENTO",
+    "bg": [
+     90,
+     40,
+     140
+    ]
+   },
+   {
+    "type": "cta"
+   }
+  ]
+ },
+ "topic": "Mito vs realidad: pez dorado, joroba del camello, toros y el rojo"
+}
