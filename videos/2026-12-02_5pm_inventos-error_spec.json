@@ -1,0 +1,155 @@
+{
+ "es": {
+  "lines": [
+   "Estos tres inventos nacieron de un error. Y el número uno salvó millones de vidas.",
+   "Número tres: el superpegamento. En mil novecientos cuarenta y dos lo descartaron... porque lo pegaba todo.",
+   "Número dos: el microondas. A un ingeniero se le derritió un chocolate en el bolsillo, junto a un radar.",
+   "El primer microondas pesaba unos trescientos cuarenta kilos.",
+   "Y el número uno: la penicilina. Alexander Fleming se fue de vacaciones y dejó sus cultivos sin lavar.",
+   "Al volver, un moho había matado las bacterias. Fue el primer antibiótico.",
+   "Sígueme para más datos curiosos."
+  ],
+  "title": "3 inventos que nacieron de un ERROR 🤯 (el #1 salvó millones de vidas) #shorts",
+  "description": "3 inventos que nacieron de un error:\n#3 SUPERPEGAMENTO: en 1942 Harry Coover (Eastman Kodak) buscaba un plástico transparente para miras de armas; el cianoacrilato se descartó porque lo pegaba todo. En 1958 se vendió como \"Eastman 910\".\n#2 MICROONDAS: en 1945 al ingeniero Percy Spencer (Raytheon) se le derritió una barra de chocolate en el bolsillo junto a un magnetrón de radar. El primer microondas comercial (Radarange, 1947) medía casi 1,8 m y pesaba unos 340 kg.\n#1 PENICILINA: en 1928 Alexander Fleming volvió de vacaciones y vio que un moho (Penicillium) había matado las bacterias de un cultivo. Fue el primer antibiótico y ha salvado millones de vidas.\n\nFuentes: Lemelson-MIT (Harry Coover, Percy Spencer); History.com (invención del microondas); APS News; American Chemical Society (descubrimiento de la penicilina).\n\n#datoscuriosos #sabiasque #inventos #historia #ciencia #curiosidades #shorts\n\nEmojis: Twemoji (CC-BY 4.0)"
+ },
+ "render_es": {
+  "handle": "@DatoCuriosoAlDia",
+  "hook_text": "3 INVENTOS|NACIDOS DE UN ERROR",
+  "mascot": "bit",
+  "caps": [
+   [
+    "ESTOS 3 INVENTOS",
+    "NACIERON",
+    "DE UN ERROR",
+    "Y EL #1",
+    "SALVÓ MILLONES",
+    "DE VIDAS"
+   ],
+   [
+    "#3",
+    "SUPERPEGAMENTO",
+    "EN 1942",
+    "LO DESCARTARON",
+    "PORQUE",
+    "LO PEGABA TODO"
+   ],
+   [
+    "#2",
+    "EL MICROONDAS",
+    "UN INGENIERO",
+    "CHOCOLATE",
+    "DERRETIDO",
+    "JUNTO A UN RADAR"
+   ],
+   [
+    "EL PRIMERO",
+    "PESABA",
+    "~340 KILOS"
+   ],
+   [
+    "#1",
+    "PENICILINA",
+    "FLEMING",
+    "SE FUE DE VACACIONES",
+    "CULTIVOS",
+    "SIN LAVAR"
+   ],
+   [
+    "UN MOHO",
+    "MATÓ",
+    "LAS BACTERIAS",
+    "EL PRIMER",
+    "ANTIBIÓTICO"
+   ],
+   [
+    "SÍGUEME",
+    "PARA MÁS DATOS"
+   ]
+  ],
+  "scenes": [
+   {
+    "type": "emoji_grid",
+    "emojis": [
+     "1f9f2",
+     "1f36b",
+     "1f9eb",
+     "1f4a1"
+    ],
+    "bg": [
+     30,
+     70,
+     150
+    ]
+   },
+   {
+    "type": "emoji",
+    "emoji": "1f9f2",
+    "label": "SUPERPEGAMENTO",
+    "rank": 3,
+    "badge_top": "DESCARTADO EN",
+    "badge_big": "1942",
+    "bg": [
+     160,
+     40,
+     60
+    ]
+   },
+   {
+    "type": "emoji",
+    "emoji": "1f36b",
+    "label": "EL MICROONDAS",
+    "rank": 2,
+    "badge_top": "UN CHOCOLATE",
+    "badge_big": "DERRETIDO",
+    "bg": [
+     120,
+     70,
+     40
+    ]
+   },
+   {
+    "type": "emoji",
+    "emoji": "1f4e1",
+    "label": "PRIMER MICROONDAS",
+    "rank": 2,
+    "badge_top": "PESABA",
+    "badge_big": "~340 KG",
+    "bg": [
+     60,
+     60,
+     90
+    ]
+   },
+   {
+    "type": "emoji",
+    "emoji": "1f9eb",
+    "label": "PENICILINA",
+    "rank": 1,
+    "badge_top": "FLEMING",
+    "badge_big": "1928",
+    "bg": [
+     30,
+     130,
+     100
+    ]
+   },
+   {
+    "type": "emoji",
+    "emoji": "1f9a0",
+    "label": "PRIMER ANTIBIÓTICO",
+    "tag": "MILLONES DE VIDAS",
+    "badge_top": "UN MOHO",
+    "badge_big": "MATÓ BACTERIAS",
+    "bg": [
+     100,
+     40,
+     150
+    ]
+   },
+   {
+    "type": "cta"
+   }
+  ]
+ },
+ "topic": "Top 3 inventos por error: superpegamento, microondas, penicilina"
+}
