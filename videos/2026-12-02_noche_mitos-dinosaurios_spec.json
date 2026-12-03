@@ -1,0 +1,159 @@
+{
+ "es": {
+  "lines": [
+   "Te mintieron sobre los dinosaurios. Y la última mentira está en tu plato.",
+   "Mito uno: el velociraptor era enorme y escamoso. Realidad: era del tamaño de un pavo, y tenía plumas.",
+   "Mito dos: el tiranosaurio y el estegosaurio vivieron juntos. Realidad: los separan más de ochenta millones de años.",
+   "El tiranosaurio vivió más cerca de nosotros que del estegosaurio.",
+   "Mito tres: los dinosaurios se extinguieron todos. Realidad: las aves son dinosaurios que sobrevivieron.",
+   "O sea: la gallina de tu plato es pariente del tiranosaurio.",
+   "Sígueme para más datos curiosos."
+  ],
+  "title": "Te MINTIERON sobre los dinosaurios 🦖 (la última mentira está en tu plato) #shorts",
+  "description": "3 mitos de dinosaurios desmentidos:\nMITO 1: el velociraptor era enorme y escamoso. REALIDAD: era del tamaño de un pavo (unos 15 kg) y tenía plumas; en 2007 se hallaron en su antebrazo las marcas donde se anclaban.\nMITO 2: el T. rex y el estegosaurio vivieron juntos. REALIDAD: el estegosaurio vivió hace unos 150 millones de años y el T. rex hace 68–66 millones; los separan más de 80 millones de años, más de lo que separa al T. rex de nosotros (~66 millones).\nMITO 3: los dinosaurios se extinguieron todos. REALIDAD: las aves son dinosaurios terópodos que sobrevivieron; la gallina es pariente del T. rex.\n\nFuentes: National Geographic (Velociraptor con plumas, 2007); Scientific American; Museo de Paleontología de la Universidad de California (UCMP); Natural History Museum de Londres.\n\n#datoscuriosos #sabiasque #dinosaurios #trex #ciencia #curiosidades #shorts\n\nEmojis: Twemoji (CC-BY 4.0)"
+ },
+ "render_es": {
+  "handle": "@DatoCuriosoAlDia",
+  "hook_text": "TE MINTIERON SOBRE|LOS DINOSAURIOS",
+  "mascot": "michi",
+  "caps": [
+   [
+    "TE MINTIERON",
+    "SOBRE LOS",
+    "DINOSAURIOS",
+    "LA ÚLTIMA MENTIRA",
+    "ESTÁ EN",
+    "TU PLATO"
+   ],
+   [
+    "MITO 1",
+    "VELOCIRAPTOR",
+    "ENORME",
+    "REALIDAD",
+    "TAMAÑO DE",
+    "UN PAVO",
+    "CON PLUMAS"
+   ],
+   [
+    "MITO 2",
+    "T. REX",
+    "Y ESTEGOSAURIO",
+    "JUNTOS",
+    "REALIDAD",
+    "LOS SEPARAN",
+    "+80 MILLONES",
+    "DE AÑOS"
+   ],
+   [
+    "EL T. REX",
+    "VIVIÓ MÁS CERCA",
+    "DE NOSOTROS",
+    "QUE DEL",
+    "ESTEGOSAURIO"
+   ],
+   [
+    "MITO 3",
+    "SE EXTINGUIERON",
+    "TODOS",
+    "REALIDAD",
+    "LAS AVES",
+    "SON DINOSAURIOS"
+   ],
+   [
+    "LA GALLINA",
+    "DE TU PLATO",
+    "ES PARIENTE",
+    "DEL T. REX"
+   ],
+   [
+    "SÍGUEME",
+    "PARA MÁS DATOS"
+   ]
+  ],
+  "scenes": [
+   {
+    "type": "emoji_grid",
+    "emojis": [
+     "1f996",
+     "1f995",
+     "1f983",
+     "1f414"
+    ],
+    "bg": [
+     40,
+     110,
+     60
+    ]
+   },
+   {
+    "type": "emoji",
+    "emoji": "1f983",
+    "label": "VELOCIRAPTOR",
+    "tag": "MITO 1",
+    "badge_top": "REALIDAD",
+    "badge_big": "COMO UN PAVO",
+    "bg": [
+     160,
+     60,
+     40
+    ]
+   },
+   {
+    "type": "emoji",
+    "emoji": "23f3",
+    "label": "NUNCA SE VIERON",
+    "tag": "MITO 2",
+    "badge_top": "SEPARADOS POR",
+    "badge_big": "+80 M AÑOS",
+    "bg": [
+     50,
+     90,
+     150
+    ]
+   },
+   {
+    "type": "emoji",
+    "emoji": "1f996",
+    "label": "T. REX",
+    "tag": "REALIDAD",
+    "badge_top": "MÁS CERCA DE",
+    "badge_big": "NOSOTROS",
+    "bg": [
+     110,
+     50,
+     150
+    ]
+   },
+   {
+    "type": "emoji",
+    "emoji": "1fab6",
+    "label": "LAS AVES",
+    "tag": "MITO 3",
+    "badge_top": "REALIDAD",
+    "badge_big": "SON DINOSAURIOS",
+    "bg": [
+     30,
+     130,
+     130
+    ]
+   },
+   {
+    "type": "emoji",
+    "emoji": "1f414",
+    "label": "LA GALLINA",
+    "tag": "GIRO FINAL",
+    "badge_top": "PARIENTE DEL",
+    "badge_big": "T. REX",
+    "bg": [
+     200,
+     110,
+     30
+    ]
+   },
+   {
+    "type": "cta"
+   }
+  ]
+ },
+ "topic": "Mito vs realidad: dinosaurios (velociraptor pavo con plumas; T. rex vs estegosaurio 80 Ma; aves = dinosaurios)"
+}
