@@ -1,0 +1,169 @@
+{
+ "es": {
+  "lines": [
+   "Este chico pasó once días sin dormir. Y el final nadie lo esperaba.",
+   "Mil novecientos sesenta y cuatro: Randy Gardner, diecisiete años, lo hizo para una feria de ciencias.",
+   "Tras veinticuatro horas despierto, tu cerebro rinde como el de alguien borracho.",
+   "Al cuarto día, Randy confundió una señal de tránsito con una persona.",
+   "Y llegó a creer que era un famoso jugador de fútbol americano.",
+   "Aguantó doscientas sesenta y cuatro horas. Récord mundial.",
+   "Y el final: Guinness ya no acepta ese récord. Es demasiado peligroso.",
+   "Sígueme para más datos curiosos."
+  ],
+  "title": "Este chico pasó 11 días SIN DORMIR 😵 (el final nadie lo esperaba) #shorts",
+  "description": "En 1964, Randy Gardner, un estudiante de 17 años de San Diego, pasó 264 horas (11 días) sin dormir para una feria de ciencias:\n• Tras 24 horas despierto, el rendimiento cae como con 0,10 % de alcohol en sangre (Dawson y Reid, Nature, 1997).\n• Al cuarto día confundió una señal de tránsito con una persona y llegó a creer que era Paul Lowe, jugador de fútbol americano.\n• Aguantó 264 horas: récord mundial.\n• El final: Guinness World Records ya no supervisa ese récord porque es demasiado peligroso.\nNo lo intentes: dormir es vital.\n\nFuentes: Guinness World Records (\"What's the limit to how long a human can stay awake?\", 2023); NPR (\"Lessons from sleeplessness\", 2024); Dawson D. y Reid K., Nature 388, 235 (1997).\n\n#datoscuriosos #sabiasque #sueño #cerebro #cuerpohumano #record #curiosidades #shorts\n\nEmojis: Twemoji (CC-BY 4.0)"
+ },
+ "render_es": {
+  "handle": "@DatoCuriosoAlDia",
+  "hook_text": "11 DÍAS|SIN DORMIR",
+  "mascot": "bombi",
+  "caps": [
+   [
+    "ESTE CHICO",
+    "PASÓ 11 DÍAS",
+    "SIN DORMIR",
+    "Y EL FINAL",
+    "NADIE LO ESPERABA"
+   ],
+   [
+    "1964",
+    "RANDY GARDNER",
+    "17 AÑOS",
+    "FERIA DE CIENCIAS"
+   ],
+   [
+    "24 HORAS",
+    "DESPIERTO",
+    "TU CEREBRO",
+    "RINDE COMO",
+    "BORRACHO"
+   ],
+   [
+    "AL CUARTO DÍA",
+    "UNA SEÑAL",
+    "DE TRÁNSITO",
+    "¡ERA UNA PERSONA!"
+   ],
+   [
+    "CREYÓ SER",
+    "UN FAMOSO",
+    "JUGADOR DE",
+    "FÚTBOL AMERICANO"
+   ],
+   [
+    "264 HORAS",
+    "RÉCORD",
+    "MUNDIAL"
+   ],
+   [
+    "EL FINAL",
+    "GUINNESS",
+    "YA NO LO ACEPTA",
+    "DEMASIADO",
+    "PELIGROSO"
+   ],
+   [
+    "SÍGUEME",
+    "PARA MÁS DATOS"
+   ]
+  ],
+  "scenes": [
+   {
+    "type": "emoji_grid",
+    "emojis": [
+     "1f634",
+     "23f0",
+     "1f9e0",
+     "1f635"
+    ],
+    "bg": [
+     40,
+     40,
+     110
+    ]
+   },
+   {
+    "type": "emoji",
+    "emoji": "1f466",
+    "label": "RANDY GARDNER",
+    "tag": "1964",
+    "badge_top": "17 AÑOS",
+    "badge_big": "FERIA DE CIENCIAS",
+    "bg": [
+     30,
+     110,
+     150
+    ]
+   },
+   {
+    "type": "emoji",
+    "emoji": "1f974",
+    "label": "24 H DESPIERTO",
+    "tag": "TU CEREBRO",
+    "badge_top": "RINDE COMO",
+    "badge_big": "BORRACHO",
+    "bg": [
+     150,
+     60,
+     40
+    ]
+   },
+   {
+    "type": "emoji",
+    "emoji": "1f6d1",
+    "label": "ALUCINACIONES",
+    "tag": "DÍA 4",
+    "badge_top": "SEÑAL DE TRÁNSITO",
+    "badge_big": "= PERSONA",
+    "bg": [
+     120,
+     30,
+     90
+    ]
+   },
+   {
+    "type": "emoji",
+    "emoji": "1f3c8",
+    "label": "CREYÓ SER",
+    "tag": "DELIRIO",
+    "badge_top": "UN FAMOSO",
+    "badge_big": "JUGADOR",
+    "bg": [
+     40,
+     120,
+     60
+    ]
+   },
+   {
+    "type": "emoji",
+    "emoji": "1f3c6",
+    "label": "RÉCORD MUNDIAL",
+    "tag": "11 DÍAS",
+    "badge_top": "AGUANTÓ",
+    "badge_big": "264 HORAS",
+    "bg": [
+     180,
+     130,
+     20
+    ]
+   },
+   {
+    "type": "emoji",
+    "emoji": "1f6ab",
+    "label": "GUINNESS",
+    "tag": "EL FINAL",
+    "badge_top": "YA NO LO ACEPTA",
+    "badge_big": "PELIGROSO",
+    "bg": [
+     160,
+     20,
+     40
+    ]
+   },
+   {
+    "type": "cta"
+   }
+  ]
+ },
+ "topic": "¿Qué pasaría si…? 11 días sin dormir (Randy Gardner)"
+}
