@@ -71,3 +71,15 @@ Subida igual que siempre (DataTransfer al input file, título en (270,230), clic
 4. Verificar el texto de `ytcp-visibility-scheduler`: "<fecha> | (GMT-05:00) Bogotá | … || <hora>".
 5. Clic #done-button (dice "Programar") y leer el enlace de `a[href*=shorts/]`.
 Si el PC no estuvo disponible en la ejecución nocturna, en la siguiente ejecución hacer también los del día actual que falten (los turnos ya pasados se publican de inmediato).
+
+## ESTILO "HISTORIA ¿POR QUÉ?" (pedido de Fido, 6 dic 2026 — formato PREFERIDO)
+Referencias que le gustan: TikToks de @dateunshoort ("¿Por qué tienes alergias?") y @momentumviralmx (Voyager 1). Son historias que explican un porqué, no listas.
+- Gancho = una pregunta o afirmación que abre un misterio ("¿Por qué el mar es salado y los ríos no?", "Los flamencos nacen grises").
+- La explicación va paso a paso como una cadena de causas (A → B → C), con 7–8 frases cortas y una escena distinta por frase (cambia cada 2–4 s).
+- Cierre con un giro o dato que sorprenda, y luego el CTA. Duración de 30–45 s.
+- Temas variados: animales, cuerpo, espacio, Tierra/océanos, historia, tecnología, comida. Que la cadena causal esté verificada en fuentes fiables.
+- Al menos 1 de los 3 videos diarios (idealmente 2) en este estilo; el resto rota con los demás formatos.
+
+## SUBIDA ROBUSTA (si cambian las coordenadas del navegador)
+Título y descripción por JS (no dependen de clics): en el diálogo, `tb = q(document,'#textbox').filter(e=>e.offsetParent)`; para cada uno: `el.focus(); document.execCommand('selectAll'); document.execCommand('insertText', false, texto)`.
+Programar por JS: clic en `#second-container-expand-button`; en `ytcp-visibility-scheduler` clic al botón cuyo texto es "Zona horaria" y luego al `tp-yt-paper-item` /Bogot/; foco+select al input de la hora; escribir la hora con la herramienta computer + Return; verificar el texto y clic en `#done-button`.
