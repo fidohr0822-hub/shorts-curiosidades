@@ -132,6 +132,8 @@ def emoji_img(code, size):
     if key not in _EMO:
         d = os.path.join(tempfile.gettempdir(), "twemoji"); os.makedirs(d, exist_ok=True)
         svg = os.path.join(d, code + ".svg"); png = os.path.join(d, f"{code}_{size}.png")
+        own = os.path.join(HERE, "data", "svg", code + ".svg")  # dibujos propios (emu, jupiter)
+        if os.path.exists(own): svg = own
         if not os.path.exists(svg):
             urllib.request.urlretrieve(f"https://raw.githubusercontent.com/jdecked/twemoji/main/assets/svg/{code}.svg", svg)
         subprocess.run(["rsvg-convert", "-w", str(size), "-h", str(size), svg, "-o", png], check=True)
@@ -213,6 +215,11 @@ def frame(t):
     if sc["type"] in ("emoji", "emoji_grid", "hero"):
         img = fancy_bg(sc.get("bg", DEFAULT_BG), t); d = ImageDraw.Draw(img)
         if sc["type"] == "hero":
+            ex = sc.get("extras", [])  # opcional: lluvia de emojis detrás
+            for j in range(10 if ex else 0):
+                e = emoji_img(ex[j % len(ex)], 190).rotate(40 * math.sin(t * 3 + j), resample=Image.BICUBIC)
+                x = 40 + (j * 397) % 850; y = 380 + ((j * 283) + t * (420 + 30 * (j % 4))) % 1000
+                img.alpha_composite(e, (int(x), int(y)))
             em = sc["emojis"]; base_sz = 700 if len(em) == 1 else 480
             punch = 1 + 0.18 * math.exp(-lt * 5) + 0.06 * min(lt / D, 1)  # golpe de zoom, nunca vacío
             for j, code in enumerate(em):
