@@ -7,6 +7,7 @@
 # escena emoji:   {"type":"emoji","emoji":"1f419","label","rank","badge_top","badge_big","bg":[r,g,b]}  (temas no geográficos)
 # escena hook con emojis: {"type":"emoji_grid","emojis":["1f419",...],"bg":[r,g,b]}
 #   emoji = código Twemoji (https://github.com/jdecked/twemoji, CC-BY 4.0: poner "Emojis: Twemoji (CC-BY 4.0)" en la descripción)
+# escena hero (USAR SIEMPRE COMO PRIMERA): {"type":"hero","emojis":["1f9e0"] (1 o 2),"bg":[r,g,b]}  gancho + emoji gigante desde el fotograma 0
 # escena cta:     {"type":"cta"}
 import json, sys, math, subprocess, os
 import numpy as np
@@ -176,7 +177,7 @@ for sc in scenes:
     elif sc["type"] == "country":
         x0, y0, x1, y1 = bbox(sc["name"]); clon, clat = centroid(sc["name"])
         ss, se = sc.get("span_start", 40), sc.get("span_end", max(4, (y1 - y0) * 2.6))
-        Z = min(3.2, ss / se); ss = se * Z
+        Z = float(min(3.2, ss / se)); ss = se * Z
         base, to_px = render_base(clon, clat + se * 0.12, ss, Z, {sc["name"]})
         prep.append((base, to_px, Z, [to_px(clon, clat)]))
     else:
@@ -209,9 +210,19 @@ def frame(t):
         mascot(img, W / 2, 760, 190, t)
         text_c(d, W / 2, 1000, spec["handle"], int(96 * pop(lt / .5)), YEL, 10)
         return img
-    if sc["type"] in ("emoji", "emoji_grid"):
+    if sc["type"] in ("emoji", "emoji_grid", "hero"):
         img = fancy_bg(sc.get("bg", DEFAULT_BG), t); d = ImageDraw.Draw(img)
-        if sc["type"] == "emoji_grid":
+        if sc["type"] == "hero":
+            em = sc["emojis"]; base_sz = 700 if len(em) == 1 else 480
+            punch = 1 + 0.18 * math.exp(-lt * 5) + 0.06 * min(lt / D, 1)  # golpe de zoom, nunca vacío
+            for j, code in enumerate(em):
+                sz = int(base_sz * punch); e = emoji_img(code, 800).resize((sz, sz), Image.LANCZOS)
+                e = e.rotate(7 * math.sin(t * 7 + j * 2), resample=Image.BICUBIC, expand=True)
+                x = W / 2 + (j - (len(em) - 1) / 2) * 490
+                img.alpha_composite(e, (max(0, int(x - e.width / 2)), int(890 - e.height / 2 + 14 * math.sin(t * 6 + j))))
+            hook(d)
+            mascot(img, W - 170, 1330, 90, t, -1)
+        elif sc["type"] == "emoji_grid":
             em = sc["emojis"]
             for j, code in enumerate(em):
                 a = 0.55 + (lt - j * .12) / .35  # visibles desde el 1er fotograma
@@ -224,7 +235,7 @@ def frame(t):
             hook(d)
             mascot(img, W - 200, 1270, 100, t, -1)
         else:
-            a = (lt - .1) / .4
+            a = 0.4 + lt / .3  # visible desde el primer fotograma de la escena
             if a > 0:
                 sz = int(560 * pop(a)); e = emoji_img(sc["emoji"], 560).resize((sz, sz), Image.LANCZOS)
                 e = e.rotate(6 * math.sin(t * 3), resample=Image.BICUBIC, expand=True)
