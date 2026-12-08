@@ -63,11 +63,11 @@ Herramientas mcp__remote-devices__Claude_Browser__*. Por cada idioma:
    q(document,'tp-yt-paper-radio-button[name=PUBLIC]')[0].click(); q(document,'#done-button')[0].click(); esperar 6 s y leer el link youtube.com/shorts/... de los <a>.
 
 ## PROGRAMAR EN YOUTUBE STUDIO (sistema diario desde 5 dic 2026)
-Una ejecución por noche produce los 3 videos del día siguiente y los programa (2:00, 5:00 y 7:00 p. m. Bogotá).
+Una ejecución por noche produce los 3 videos del día siguiente y los programa (9:00 a. m., 2:00 p. m. y 7:00 p. m. Bogotá; horario fijo pedido por Fido el 8 dic, 5 h entre videos).
 Subida igual que siempre (DataTransfer al input file, título en (270,230), clic en "Detalles" (110,172) — NUNCA Escape —, descripción en (270,390), "No es para niños", 3× #next-button). En Visibilidad:
 1. Clic (270,452) para desplegar "Programar" (la fecha por defecto es mañana; verificar).
 2. Clic en la zona horaria (365,387) y por JS clic en el `tp-yt-paper-item` cuyo texto coincide con /Bogot/ (<40 caracteres).
-3. Por JS: focus()+select() en `ytcp-visibility-scheduler input`; luego escribir con la herramienta computer "2:00 p.m." / "5:00 p.m." / "7:00 p.m." y Return.
+3. Por JS: focus()+select() en `ytcp-visibility-scheduler input`; luego escribir con la herramienta computer "9:00 a.m." / "2:00 p.m." / "7:00 p.m." y Return.
 4. Verificar el texto de `ytcp-visibility-scheduler`: "<fecha> | (GMT-05:00) Bogotá | … || <hora>".
 5. Clic #done-button (dice "Programar") y leer el enlace de `a[href*=shorts/]`.
 Si el PC no estuvo disponible en la ejecución nocturna, en la siguiente ejecución hacer también los del día actual que falten (los turnos ya pasados se publican de inmediato).
