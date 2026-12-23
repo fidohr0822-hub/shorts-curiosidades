@@ -64,3 +64,11 @@
   DESCARTADOS (no cumplen las reglas nuevas; NO subir, los archivos se quedan en videos/ como archivo): 2026-12-16_noche_hoyo-tierra · 2026-12-29_noche_vivir-en-la-luna · 2027-01-05_noche_agujero-negro · 2027-01-08_noche_primer-video-youtube · 2027-01-10_noche_luna-sol-eclipse
   24 DIC EN YOUTUBE: ballena-vs-dinosaurio (2:00 p. m.) y mitos-espacio (7:00 p. m.) siguen programados. planetas-extremos (https://youtube.com/shorts/XHEzS2u4HQc) se QUITÓ el 23 dic ~5:40 p. m. con el sí de Fido: quedó PRIVADO y su fecha se movió al 31 dic 2027 (reserva; no reprogramar). El turno de 9:00 a. m. del 24 dic queda sin video.
 - 23 dic: Fido pidió "haz todo lo que sea necesario… quita los videos y haz unos nuevos". Se añadieron 6 guiones más a semana3.py (15 en total).
+
+- SUBIDA DESDE LA NUBE (23 dic ~6:30 p. m., Fido: "haz eso todo tú, que no se suban videos repetidos"). Desde ahora Claude Duet renderiza y programa en YouTube desde la nube, por tandas que Fido aprueba. La tarea programada del PC NO sube ni programa nada (ver aviso arriba en pipeline/README.md).
+  Tanda 1 (25 al 28 dic), EN PROCESO — no la toque ninguna otra ejecución:
+  25 dic: 9:00 a. m. 2026-12-25_manana_papa-noel-rojo · 2:00 p. m. 2027-01-09_noche_colibri-vs-humano · 7:00 p. m. 2026-12-14_manana_cebolla-llorar
+  26 dic: 9:00 a. m. 2026-12-28_noche_vacas-mejores-amigas · 2:00 p. m. 2026-12-16_manana_mitos-cuerpo · 7:00 p. m. 2026-12-14_tarde_animales-duermen-raro
+  27 dic: 9:00 a. m. 2026-12-31_noche_pie-dormido · 2:00 p. m. 2026-12-30_noche_dinosaurios-raros · 7:00 p. m. 2026-12-14_noche_rayo-avion
+  28 dic: 9:00 a. m. 2026-12-16_tarde_guepardo-vs-halcon · 2:00 p. m. 2027-01-07_noche_records-cuerpo · 7:00 p. m. 2027-01-01_noche_cerebro-vs-computadora
+  REPETIDOS EVITADOS: 2027-01-06_noche_mitos-animales2 repite el mito del camello (ya publicado en fZj7XMbbRMM) → DESCARTADO. 2027-01-03_manana_delfin-medio-cerebro (semana3) repite el dato del delfín de animales-duermen-raro → DESCARTADO.

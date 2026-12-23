@@ -1,5 +1,10 @@
 # Pipeline diario de Shorts (ES + EN)
 
+> **AVISO 23 DIC 2026 (pedido de Fido): la producción y la subida ahora se hacen DESDE LA NUBE (Claude Duet), no desde el PC.**
+> La tarea programada del PC NO debe renderizar, subir ni programar videos. Si corre, solo debe terminar sin hacer nada
+> (como mucho, anotar en historial.md que corrió). Así no se suben videos repetidos. Detalle en historial.md ("SUBIDA DESDE LA NUBE").
+
+
 Canales: ES @DatoCuriosoAlDia (Studio channel UCQSD9jhIpHl4LdaPR8BL8vQ) · EN @CuriousFactADay (Studio channel UCoVeDKEemaZ7o9cisXS5tyg).
 
 ## REGLAS DESDE EL 23 DIC 2026 (Fido aprobó; mandan sobre el resto de este archivo)
