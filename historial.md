@@ -72,3 +72,5 @@
   27 dic: 9:00 a. m. 2026-12-31_noche_pie-dormido · 2:00 p. m. 2026-12-30_noche_dinosaurios-raros · 7:00 p. m. 2026-12-14_noche_rayo-avion
   28 dic: 9:00 a. m. 2026-12-16_tarde_guepardo-vs-halcon · 2:00 p. m. 2027-01-07_noche_records-cuerpo · 7:00 p. m. 2027-01-01_noche_cerebro-vs-computadora
   REPETIDOS EVITADOS: 2027-01-06_noche_mitos-animales2 repite el mito del camello (ya publicado en fZj7XMbbRMM) → DESCARTADO. 2027-01-03_manana_delfin-medio-cerebro (semana3) repite el dato del delfín de animales-duermen-raro → DESCARTADO.
+- TANDA 1, ESTADO REAL (23 dic ~6:45 p. m.): SUBIDO y PROGRAMADO desde la nube solo 2026-12-25 9:00 a. m. Papá Noel → https://youtube.com/shorts/v12bPXAFGTU (privado hasta el 25 dic 9:00 a. m. Bogotá). NO SUBIR OTRA VEZ.
+  Los otros 11 de la tanda 1 NO se subieron: el plan gratis de Windsor.ai solo deja 1 subida al día. Quedan EN ESPERA hasta que Fido decida cómo seguir (PC, 1 al día desde la nube o plan pago). Mientras tanto, la tarea del PC sigue sin subir nada.
