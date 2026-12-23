@@ -2,11 +2,35 @@
 
 Canales: ES @DatoCuriosoAlDia (Studio channel UCQSD9jhIpHl4LdaPR8BL8vQ) · EN @CuriousFactADay (Studio channel UCoVeDKEemaZ7o9cisXS5tyg).
 
+## REGLAS DESDE EL 23 DIC 2026 (Fido aprobó; mandan sobre el resto de este archivo)
+Datos del canal (vistas al 23 dic): ganan los datos raros de animales o del cuerpo con un número pequeño en la 1.ª frase
+(pulpo 3 corazones 2.000; ballena 2 latidos/min 1.500; crecerías 5 cm 1.500; Marte azul, 11 días sin dormir, mitos dinosaurios 1.400).
+Pierden las comparaciones con números gigantes y la historia de instituciones/tecnología (Sol vs Tierra 289; Harvard vs Oxford 304;
+caer en Júpiter 335; lágrimas en el espacio 335; primer mensaje de internet 459). Lo que decide es cuánta gente se queda en el 1.er segundo
+(52-60 % en los buenos vs 22-44 % en los malos), no la duración.
+Afuera (otros canales en español, 23 dic): Instructivo Humano (34 videos) 1,7 M "¡Estuviste dentro de tu abuela!" y 1,2 M "Tus células viven
+en tu mamá hasta 27 años"; "¿Qué le pasa a tu cuerpo si dejas el alcohol hoy?" 568 K; "una tapita te salva de ahogarte" 146 K;
+"Por qué en Chile se dice Viejito Pascuero" 142 K. Los "¿qué pasaría si desapareciera la Luna / la Tierra sin aire?" en dibujo plano: 500-1.500.
+Copiamos FORMATO, estructura, ritmo y estilo de gancho; los guiones, la voz y los dibujos son SIEMPRE nuestros (nada de texto, audio ni imágenes de otros canales).
+1. La 1.ª frase habla de TI: "tú / tu cuerpo / tu mamá / tu casa" (o un animal con un dato que se pueda imaginar). Un número pequeño y concreto
+   ("3 corazones", "5 cm", "14 días"), nunca cifras gigantes (millones de km, megavatios, millones de Tierras).
+2. Formatos que sí: "Te mintieron sobre…" (MITO), dato raro de animal, dato de tu cuerpo, HISTORIA ¿POR QUÉ? de algo que te pasa a ti,
+   y el NUEVO "TU CUERPO DÍA A DÍA": "¿Qué le pasa a tu cuerpo si…?" con etiqueta arriba "DÍA 1", "DÍA 3", "DÍA 7"… (tag en top5.py).
+3. Formatos que NO: ¿qué pasaría si…? de espacio genérico (Luna, agujeros negros, caer en planetas), X vs Y de números gigantes,
+   historia de universidades/inventos/internet. Espacio solo si toca tu cuerpo o algo que puedas ver (ej. atardecer azul en Marte).
+4. Objetos de todos los días ("para qué sirve esto que tienes en la mano") y temas de temporada o de Latinoamérica (Navidad, Año Nuevo,
+   costumbres de nuestros países) cuando haya fecha cerca.
+5. hook_text = la misma 1.ª frase, máx. 2 líneas de ≤ 18 caracteres; título = esa frase con 1-2 palabras en MAYÚSCULAS.
+6. Último dato = giro que te involucra ("igual que tú con tu mejor amigo", "ya sabes a quién culpar"), antes del CTA.
+Cola actual y descartados: ver historial.md ("COLA REORDENADA 23 DIC"). Guiones nuevos en pipeline/examples/mes/semana3.py
+(renderizar con: python3 pipeline/examples/mes/lote_mes.py semana3 [clave]).
+
 ## Formatos (rotar; nunca el mismo formato dos veces seguidas; top 5 ≈ la mitad de los videos)
 - TOP 5 en cuenta regresiva (40–60 s): ver abajo.
 - DATO ÚNICO a fondo (25–35 s): un dato impactante explicado en 4–6 escenas (como el pulpo/Venus).
 - MITO vs REALIDAD (30–45 s): 3 mitos populares desmentidos con datos ("tag": "MITO"/"REALIDAD").
 - ¿QUÉ PASARÍA SI…? (30–45 s): escenario hipotético explicado con ciencia real y verificable.
+- TU CUERPO DÍA A DÍA (30–40 s): "¿Qué le pasa a tu cuerpo si…?" con contador DÍA 1 → DÍA 30 en el tag (formato nuevo, 23 dic).
 - X vs Y (30–45 s): comparación de dos cosas (animales, planetas, países, inventos) en 3–4 rondas con números.
 Todos se hacen con pipeline/top5.py: en las escenas "rank" es opcional; sin rank se puede usar "tag" (texto arriba, ej. "MITO", "RONDA 1") y "badge_top"/"badge_big" son opcionales.
 
