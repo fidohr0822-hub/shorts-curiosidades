@@ -1,8 +1,8 @@
 # Pipeline diario de Shorts (ES + EN)
 
-> **AVISO 23 DIC 2026 (Fido eligió): la tarea del PC SÍ sube y programa, 3 videos al día (9:00 a. m., 2:00 p. m., 7:00 p. m.).**
-> Claude Duet, desde la nube, escribe los guiones y renderiza los videos en el repo. Antes de subir, revisa en historial.md
-> qué ya está SUBIDO para no repetir (Papá Noel del 25 dic ya está programado: youtube.com/shorts/v12bPXAFGTU).
+> **AVISO 23 DIC 2026, 8:20 p. m. (Fido cambió de idea): la tarea programada del PC NO debe renderizar, subir ni programar NADA.**
+> Desde ahora sale 1 solo video al día, hecho y subido desde la nube por Claude Duet, con el sí de Fido. Si la tarea del PC corre,
+> debe terminar sin hacer nada (como mucho, anotar en historial.md que corrió). Así no se suben videos repetidos.
 
 
 Canales: ES @DatoCuriosoAlDia (Studio channel UCQSD9jhIpHl4LdaPR8BL8vQ) · EN @CuriousFactADay (Studio channel UCoVeDKEemaZ7o9cisXS5tyg).
