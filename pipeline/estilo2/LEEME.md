@@ -1,0 +1,9 @@
+# Estilo 2 (animación propia)
+Pasos desde `pipeline/estilo2`, con `python3 -m http.server 8765` corriendo en `pipeline/`:
+1. Voz: `python3 pipeline/tts.py pipeline/estilo2/<x>_voz.json` (desde la raíz) y `palabras.py` para los tiempos por palabra.
+2. Imagen: `node render.js <x>.js ../../out/words_<x>.json ../../out/full` · revisar antes con `hoja.sh`.
+3. Sonido: `<x>_sonido.py` (usa `sfx.py`) y unir con ffmpeg.
+Reglas: una idea por escena, dibujar lo que dice la voz, etiqueta con la palabra clave, datos verificados.
+## Textos para YouTube
+- colibri: "Este CORAZÓN late 1.200 veces por MINUTO 🐦❤️ (y cada noche se apaga) #shorts"
+- bano: "¿Qué le pasa a tu CUERPO si NO te bañas en un MES? 🚿😬 #shorts" (aclarar en la descripción que los días son aproximados)
