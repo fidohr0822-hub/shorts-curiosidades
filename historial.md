@@ -95,3 +95,6 @@
 - ESTILO 2 (24 dic, Fido: "Empezamos a subir videos desde mañana con el nuevo estilo, hazlos y déjalos programados para los días"). 1 video al día, 9:00 a. m. Bogotá, hechos y subidos SOLO desde la sesión de Claude Code (Windsor gratis: 1 subida al día). Código en pipeline/estilo2.
   2026-12-25 9:00 a. m. · HISTORIA ¿CÓMO? · animales · michi · El colibrí se apaga cada noche — 35.1 s — PROGRAMADO https://youtube.com/shorts/vi6VykUaQxs · videos/2026-12-25_manana_colibri-se-apaga_es.mp4. NO SUBIR OTRA VEZ.
   2026-12-26 9:00 a. m. · TU CUERPO DÍA A DÍA · bombi · Un mes sin bañarte — 39.4 s — LISTO, se sube el 25 dic después de las 3:00 a. m. · videos/2026-12-26_manana_un-mes-sin-banarte_es.mp4
+- 25 dic: baño SUBIDO a YouTube ES, d25Gz0kx0y8, privado y programado para el 26 dic 9:00 a. m. Bogotá. NO SUBIR OTRA VEZ.
+- 26 dic: Windsor responde que v12bPXAFGTU, XHEzS2u4HQc y r_queFYSTYg ya no existen en el canal (no los borró Claude Code). Ya no hay fecha 2027 que quitar.
+- 27 dic: cuervo que recuerda tu cara (michi), HECHO, sin subir: videos/2026-12-27_manana_cuervo-recuerda-tu-cara_es.mp4. Falta el visto bueno de Fido.

@@ -7,3 +7,5 @@ Reglas: una idea por escena, dibujar lo que dice la voz, etiqueta con la palabra
 ## Textos para YouTube
 - colibri: "Este CORAZÓN late 1.200 veces por MINUTO 🐦❤️ (y cada noche se apaga) #shorts"
 - bano: "¿Qué le pasa a tu CUERPO si NO te bañas en un MES? 🚿😬 #shorts" (aclarar en la descripción que los días son aproximados)
+- cuervo: "Si MOLESTAS a un CUERVO, NO olvida tu CARA 🐦‍⬛😳 #shorts" (fuentes: Audubon, National Wildlife Federation, NPR)
+`personas.js` tiene el personaje compartido (`guy`, `pill`); si cambia, revisar baño y cuervo.
