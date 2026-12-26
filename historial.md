@@ -97,4 +97,4 @@
   2026-12-26 9:00 a. m. · TU CUERPO DÍA A DÍA · bombi · Un mes sin bañarte — 39.4 s — LISTO, se sube el 25 dic después de las 3:00 a. m. · videos/2026-12-26_manana_un-mes-sin-banarte_es.mp4
 - 25 dic: baño SUBIDO a YouTube ES, d25Gz0kx0y8, privado y programado para el 26 dic 9:00 a. m. Bogotá. NO SUBIR OTRA VEZ.
 - 26 dic: Windsor responde que v12bPXAFGTU, XHEzS2u4HQc y r_queFYSTYg ya no existen en el canal (no los borró Claude Code). Ya no hay fecha 2027 que quitar.
-- 27 dic: cuervo que recuerda tu cara (michi), HECHO, sin subir: videos/2026-12-27_manana_cuervo-recuerda-tu-cara_es.mp4. Falta el visto bueno de Fido.
+- 27 dic: cuervo que recuerda tu cara (michi), SUBIDO con el sí de Fido, wu9he0UFWR4, privado y programado para el 27 dic 9:00 a. m. Bogotá: videos/2026-12-27_manana_cuervo-recuerda-tu-cara_es.mp4. NO SUBIR OTRA VEZ.
