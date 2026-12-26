@@ -98,3 +98,4 @@
 - 25 dic: baño SUBIDO a YouTube ES, d25Gz0kx0y8, privado y programado para el 26 dic 9:00 a. m. Bogotá. NO SUBIR OTRA VEZ.
 - 26 dic: Windsor responde que v12bPXAFGTU, XHEzS2u4HQc y r_queFYSTYg ya no existen en el canal (no los borró Claude Code). Ya no hay fecha 2027 que quitar.
 - 27 dic: cuervo que recuerda tu cara (michi), SUBIDO con el sí de Fido, wu9he0UFWR4, privado y programado para el 27 dic 9:00 a. m. Bogotá: videos/2026-12-27_manana_cuervo-recuerda-tu-cara_es.mp4. NO SUBIR OTRA VEZ.
+- 26 dic: Fido autorizó hacer, subir y programar 1 video al día SIN pedirle aprobación ("todos los días lo haces tú solo sin mi aprobación"). Reemplaza la regla del sí diario. Tarea diaria 3:23 a. m. Bogotá, programa el video del día siguiente a las 9:00 a. m.
