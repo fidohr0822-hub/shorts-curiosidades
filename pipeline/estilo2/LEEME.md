@@ -9,3 +9,4 @@ Reglas: una idea por escena, dibujar lo que dice la voz, etiqueta con la palabra
 - bano: "¿Qué le pasa a tu CUERPO si NO te bañas en un MES? 🚿😬 #shorts" (aclarar en la descripción que los días son aproximados)
 - cuervo: "Si MOLESTAS a un CUERVO, NO olvida tu CARA 🐦‍⬛😳 #shorts" (fuentes: Audubon, National Wildlife Federation, NPR)
 `personas.js` tiene el personaje compartido (`guy`, `pill`); si cambia, revisar baño y cuervo.
+- voyager: "Si le dices HOLA a esta NAVE, te contesta en 2 DÍAS 🛰️😳 #shorts" (fuentes: NASA Science, NASA JPL, CBS News)
