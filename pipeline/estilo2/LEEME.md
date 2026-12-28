@@ -10,3 +10,4 @@ Reglas: una idea por escena, dibujar lo que dice la voz, etiqueta con la palabra
 - cuervo: "Si MOLESTAS a un CUERVO, NO olvida tu CARA 🐦‍⬛😳 #shorts" (fuentes: Audubon, National Wildlife Federation, NPR)
 `personas.js` tiene el personaje compartido (`guy`, `pill`); si cambia, revisar baño y cuervo.
 - voyager: "Si le dices HOLA a esta NAVE, te contesta en 2 DÍAS 🛰️😳 #shorts" (fuentes: NASA Science, NASA JPL, CBS News)
+- ojo: "Tienes un HUECO en la VISTA y NO lo sabes 👁️😳 (haz la prueba) #shorts" (fuentes: Eye/Nature 2024, York University, PBS). La voz lleva pausas extra tras las frases 4 (+1,5 s) y 5 (+1,2 s) para hacer la prueba.
